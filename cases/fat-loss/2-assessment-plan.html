@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Assessment Plan · Synthetic case</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+:root{--paper:#fff;--panel:#F6F6F4;--plate:#0E1416;--ink:#0E1416;--ink2:#3A3F41;--muted:#6B7072;--faint:#9A9FA1;--hair:#E6E6E2;--hair2:#EFEFEC;
+ --ok:#0F7A5A;--ok-soft:#DDEFE6;--no:#B04A37;--no-soft:#F8E8E3;--no-ink:#9A3F2E;--r:18px;--r2:14px;--r3:10px;
+ --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.5;font-size:15px;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums;letter-spacing:-.006em}
+.page{max-width:1040px;margin:0 auto;padding:40px 32px 44px}
+.backlink{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.02em;color:var(--ok);text-decoration:none;margin-bottom:14px}
+.backlink:hover{text-decoration:underline}
+@media print{.backlink{display:none}}
+.brand{font-size:10px;letter-spacing:.24em;font-weight:700;display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.brand span.tag{letter-spacing:.05em;font-weight:500;color:var(--faint)}
+.trk{display:flex;align-items:flex-start;letter-spacing:0;font-weight:500}
+.ts{display:flex;flex-direction:column;align-items:center;min-width:86px}
+.ts i{display:flex;align-items:center;justify-content:center;width:12px;height:12px;border-radius:50%;border:2px solid #D2D4D1;background:#fff;font-style:normal;font-size:8px;line-height:1;color:#fff}
+.ts.done i{background:#8D9294;border-color:#8D9294}
+.ts.on i{background:var(--ok);border-color:var(--ok);box-shadow:0 0 0 3px var(--ok-soft)}
+.ts b{font-size:9px;letter-spacing:.16em;font-weight:700;color:#B4B7B5;margin-top:4px}
+.ts.done b{color:#6B7779}.ts.on b{color:var(--ink)}
+.ts small{font-size:8.5px;color:#C0C3C1;letter-spacing:0;text-align:center;line-height:1.25;max-width:96px}
+.ts.on small{color:var(--ok);font-weight:600}.ts.done small{color:#9A9EA0}
+.tl{height:2px;background:var(--hair);width:30px;margin-top:5px;flex:none}
+.hd{border-bottom:1px solid var(--ink);padding:18px 0 13px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap}
+.hd h1{font-size:34px;letter-spacing:-.04em;line-height:1.05;font-weight:700}
+.hd h1 em{font-style:normal;color:var(--muted);font-weight:500}
+.hd .sub{font-size:13px;color:var(--muted);margin-top:5px;max-width:720px}
+.dates{text-align:right;font-size:11.5px;color:var(--muted);line-height:1.65}
+.dates b{color:var(--ink);font-weight:600}
+.sec{display:flex;align-items:baseline;gap:12px;margin:22px 2px 8px;flex-wrap:wrap}
+.sec h2{font-size:19px;font-weight:700;letter-spacing:-.03em}
+.sec .n{font-size:19px;font-weight:700;color:var(--ok);letter-spacing:-.03em}
+.sec .sub{font-size:12.5px;color:var(--faint)}
+.k{font-size:9.5px;letter-spacing:.16em;font-weight:700;color:var(--faint);text-transform:uppercase}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.bx{background:var(--panel);border-radius:var(--r2);padding:15px 19px}
+.bx b.t{display:block;font-size:14.5px;font-weight:700;letter-spacing:-.02em;margin:6px 0 5px}
+.bx p{font-size:12.5px;color:var(--ink2);line-height:1.6}
+.bx p+p{margin-top:6px}
+.bx ul{list-style:none;margin-top:6px}
+.bx li{font-size:12.5px;color:var(--ink2);padding:3px 0 3px 14px;position:relative;line-height:1.45}
+.bx li:before{content:"";position:absolute;left:0;top:10px;width:5px;height:5px;border-radius:50%;background:var(--ok)}
+.bx.no li:before{background:var(--no)}
+.bx.line{background:#fff;border:1px solid var(--hair)}
+.bx.ok{background:var(--ok-soft)}
+.bx.warn{background:var(--no-soft)}
+.plate{background:var(--plate);color:#F2F2EF;border-radius:var(--r);padding:20px 24px;position:relative;overflow:hidden}
+.plate .k{color:#8A9092}
+.plate p{font-size:12.5px;color:#C9CDCD;line-height:1.6}
+.plate b.big{display:block;font-size:26px;font-weight:700;letter-spacing:-.035em;line-height:1.1;color:#fff}
+.plate .em{color:#6FC69A}
+.plate .red{color:#E9B7A9}
+.quote{font-size:18px;letter-spacing:-.02em;font-weight:500;line-height:1.35;margin:14px 0 4px}
+.quote small{display:block;font-size:11.5px;color:var(--faint);font-weight:400;margin-top:4px;letter-spacing:0}
+table{width:100%;border-collapse:collapse}
+.tbl th{font-size:9.5px;letter-spacing:.16em;font-weight:700;color:var(--faint);text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--hair);background:var(--panel);text-transform:uppercase}
+.tbl th:first-child,.tbl td:first-child{padding-left:12px}
+.tbl td{padding:9px 10px 9px 0;border-bottom:1px solid var(--hair2);font-size:12.5px;vertical-align:top;line-height:1.45;color:var(--ink2)}
+.tbl td.n{font-weight:600;color:var(--ink)}
+.tbl td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl tr.group td{background:var(--panel);font-size:9.5px;letter-spacing:.16em;font-weight:700;color:var(--faint);text-transform:uppercase;padding:6px 12px}
+.tbl .cur{font-weight:700;color:var(--ink)}
+.tbl .hi{color:var(--no-ink);font-weight:700}
+.tbl .okc{color:var(--ok);font-weight:700}
+.role{display:inline-block;font-size:9px;letter-spacing:.14em;font-weight:700;padding:2px 7px;border-radius:999px;border:1px solid var(--hair);color:var(--muted);white-space:nowrap;text-transform:uppercase}
+.role.goal{color:var(--ok);border-color:var(--ok);background:var(--ok-soft)}
+.role.bd{color:var(--no-ink);border-color:#E9B7A9;background:var(--no-soft)}
+.role.par{color:var(--muted)}
+.dots{color:var(--ok);letter-spacing:1px;font-size:11px;white-space:nowrap}
+.dots i{font-style:normal;color:#D2D4D1}
+.rows{margin-top:12px;border:1px solid var(--hair);border-radius:var(--r2);overflow:hidden}
+.rows .rh{background:var(--panel);padding:7px 18px;font-size:9.5px;letter-spacing:.16em;font-weight:700;color:var(--faint);display:grid;grid-template-columns:24% 1fr 1fr 1fr 15%;gap:10px;text-transform:uppercase}
+.rw{padding:12px 18px;border-top:1px solid var(--hair2);display:grid;grid-template-columns:24% 1fr 1fr 1fr 15%;gap:10px;align-items:baseline}
+.rw .nm{font-weight:700;font-size:14px;letter-spacing:-.02em}
+.rw .nm small{display:block;font-weight:400;color:var(--faint);font-size:11px;letter-spacing:0}
+.rw .v{font-size:17px;font-weight:700;letter-spacing:-.025em}
+.rw .v small{display:block;font-size:9.5px;font-weight:600;color:var(--faint);letter-spacing:.12em;margin-bottom:1px;text-transform:uppercase}
+.rw .v.was{color:var(--muted)}
+.rw .v.exp{color:var(--muted)}
+.rw .v.exp.bd{color:var(--no-ink)}
+.rw .st{font-size:10px;letter-spacing:.1em;font-weight:700;text-transform:uppercase;text-align:right;padding:4px 9px;border-radius:999px;justify-self:end}
+.st.ok{color:var(--ok);background:var(--ok-soft)}
+.st.no{color:var(--no-ink);background:var(--no-soft)}
+.st.na{color:var(--muted);background:var(--panel)}
+.vd{border-radius:var(--r);padding:22px 26px;color:#F2F2EF;background:var(--plate);position:relative;overflow:hidden}
+.vd:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--ok)}
+.vd.na:before{background:#8D9294}
+.vd .k{color:#8A9092}
+.vd .a{font-size:40px;font-weight:700;letter-spacing:-.045em;line-height:1;margin:12px 0 10px;color:#6FC69A}
+.vd.na .a{color:#D9DAD6}
+.vd .w{font-size:13px;color:#C9CDCD;line-height:1.55;max-width:760px}
+.vd .w b{color:#fff;font-weight:600}
+.svc{background:var(--panel);border-radius:var(--r2);padding:11px 20px;margin-top:14px;font-size:12.5px;color:var(--ink2)}
+.footrow{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;border-top:1px solid var(--hair);margin-top:14px;padding-top:10px}
+.foot{font-size:10.5px;color:var(--faint);line-height:1.6;max-width:880px}
+.foot b{color:var(--ink2);font-weight:600}
+.foot b.demo{color:var(--no)}
+.seal svg{display:block;width:52px;height:52px}
+.note{font-size:11.5px;color:var(--faint);margin-top:8px;line-height:1.5}
+.cols{display:grid;grid-template-columns:1.15fr 1fr;gap:14px;margin-top:10px}
+.chart{background:#fff;border:1px solid var(--hair);border-radius:var(--r2);padding:12px 14px}
+.chart .cap{font-size:11px;color:var(--muted);margin-bottom:4px}
+.chart svg{width:100%;height:auto;display:block}
+.lvl{margin-top:10px}
+.lvl .lh{font-size:9.5px;letter-spacing:.16em;font-weight:700;color:var(--faint);padding:7px 0 4px;text-transform:uppercase;border-bottom:1px solid var(--hair)}
+.lvl .lh b{color:var(--ink);font-size:12.5px;letter-spacing:-.01em;text-transform:none;margin-right:8px}
+.it{display:grid;grid-template-columns:22% 1fr 22% 11%;gap:12px;padding:9px 0;border-bottom:1px solid var(--hair2);font-size:12.5px;align-items:baseline}
+.it .nm{font-weight:600;color:var(--ink)}
+.it .nm small{display:block;font-weight:400;color:var(--faint);font-size:11px}
+.it .was{color:var(--muted);font-size:11.5px}
+.it .was b{color:var(--ink2);font-weight:600}
+.tag{display:inline-block;font-size:9px;letter-spacing:.14em;font-weight:700;padding:2px 7px;border-radius:999px;text-transform:uppercase;white-space:nowrap}
+.tag.use{color:var(--ok);background:var(--ok-soft)}
+.tag.not{color:var(--muted);background:var(--panel)}
+.tag.res{color:var(--ink2);background:var(--hair2)}
+.tag.no{color:var(--no-ink);background:var(--no-soft)}
+.pb{break-before:page}
+@media screen and (max-width:860px){.grid2,.grid3,.cols{grid-template-columns:1fr}.rows .rh{display:none}.rw{grid-template-columns:1fr 1fr;gap:6px}.rw .st{justify-self:start}.hd{flex-direction:column;align-items:flex-start}.dates{text-align:left}.it{grid-template-columns:1fr 1fr}.brand{flex-direction:column;gap:10px}}
+@media print{
+ @page{size:A4;margin:9mm 11mm 8mm}
+ html,body{font-size:10pt}.page{padding:0;max-width:none}
+ .grid2,.cols{grid-template-columns:1fr 1fr!important}.grid3{grid-template-columns:1fr 1fr 1fr!important}
+ .rows .rh{display:grid!important;grid-template-columns:22% 1fr 1fr 1fr 12%!important}.rw{grid-template-columns:22% 1fr 1fr 1fr 12%!important}
+ .hd{padding:6px 0 7px;margin-bottom:8px}.hd h1{font-size:22pt}.hd .sub{font-size:8.6pt}.dates{font-size:8pt}
+ .sec{margin:9px 0 4px}.sec h2,.sec .n{font-size:12pt}.sec .sub{font-size:8.3pt}
+ .bx{padding:8px 12px}.bx b.t{font-size:10pt}.bx p,.bx li{font-size:8.5pt;line-height:1.5}
+ .plate{padding:12px 16px}.plate b.big{font-size:16pt}.plate p{font-size:8.5pt}
+ .vd{padding:13px 17px}.vd .a{font-size:26pt;margin:7px 0 5px}.vd .w{font-size:8.8pt}
+ .rows{margin-top:8px}.rows .rh{padding:4px 12px;font-size:7pt}.rw{padding:6px 12px}.rw .nm{font-size:10pt}.rw .nm small{font-size:7.5pt}.rw .v{font-size:12pt}.rw .v small{font-size:6.8pt}.rw .st{font-size:7pt}
+ .tbl th{font-size:7pt;padding:4px 8px 4px 0}.tbl td{font-size:8.4pt;padding:5px 8px 5px 0}.tbl tr.group td{font-size:7pt;padding:3px 10px}
+ .it{font-size:8.4pt;padding:5px 0}.it .nm small,.it .was{font-size:7.6pt}
+ .quote{font-size:12.5pt}.quote small{font-size:8pt}
+ .svc{padding:5px 12px;font-size:8.3pt;margin-top:8px}
+ .footrow{margin-top:7px;padding-top:5px}.foot{font-size:7.2pt;line-height:1.45}.seal svg{width:11mm;height:11mm}
+ .note{font-size:7.8pt}.chart{padding:8px 10px}.chart .cap{font-size:7.8pt}
+ .vd,.bx,.plate,.rw,tr,.it,.chart{break-inside:avoid}.sec,.lvl .lh,.rows .rh{break-after:avoid}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style><style>.grid2>*,.grid3>*,.cols>*,.bx{min-width:0}.mxw{max-width:100%}</style>
+<style>@media screen and (max-width:640px){.mxw.fit table{min-width:0!important}.mxw.fit td,.mxw.fit th{padding-right:8px}}</style>
+<style>@media screen and (max-width:640px){.mxw:not(.fit):not(.nostick) .tbl tr:not(.group)>:first-child{position:sticky;left:0;z-index:1;background:#fff;box-shadow:1px 0 0 var(--hair);width:7.5rem;min-width:7.5rem;max-width:7.5rem;white-space:normal;word-break:normal}.bx .mxw:not(.fit):not(.nostick) .tbl tr:not(.group)>td:first-child,.mxw:not(.fit):not(.nostick) .tbl tr>th:first-child{background:var(--panel)}}</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect width='22' height='22' rx='6' fill='%230F7A5A'/%3E%3Cpath d='M4.5 16 C 8 15.5, 9 9.5, 13.5 8' stroke='white' stroke-width='2.2' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='16.5' cy='5.5' r='1.9' fill='white'/%3E%3C/svg%3E">
+</head><body><div class="page"><a class="backlink" href="index.html">← The full case</a><div class="brand"><div>TRAJECTORIES · ASSESSMENT PLAN <span class="tag">· synthetic case</span></div><div class="trk"><div class="ts on"><i></i><b>ASSESS</b><small>YOU ARE HERE · where you are and where we go</small></div><div class="tl"></div><div class="ts "><i></i><b>ACT</b><small>how we go</small></div><div class="tl"></div><div class="ts "><i></i><b>VERIFY</b><small>what came out</small></div></div></div><div class="hd"><div><h1>Assessment Plan</h1><div class="sub">Synthetic case · Cycle 01 · drawn up 5 Aug 2026, before any prescription · for the proposed goal</div></div><div class="dates">results by <b>11.08.2026</b><br>then <b>Dynamics · Baseline</b><br>contact <b>12.08.2026</b> — plan and forecast</div></div><div class="grid2"><div class="plate"><div class="k">Goal · proposed · FAT LOSS</div><b class="big">One lab visit. One body-composition visit. Nothing at home before the start.</b><p style="margin-top:8px">Measure — body fat. Boundary — muscle not below start. Everything on this page answers the goal — not “everything at once”.</p></div><div class="bx"><div class="k">Why</div><p>Without a body-composition measurement under standard conditions we cannot record the start point and the forecast: fat and muscle have only been measured at the gym. Blood is needed to build the Action Plan safely and precisely — the last draw is from 05.2026 and HbA1c has never been measured.</p><p style="margin-top:6px"><span class="role goal">GOAL MEASURE</span> we judge the goal by it &nbsp;<span class="role bd">BOUNDARY</span> we protect it &nbsp;<span class="role par">EXPLAINS</span> helps understand the response &nbsp;<span class="role par">RESOURCE</span> without it the plan may not work &nbsp;<span class="role bd">SAFETY</span> safety of actions</p></div></div><div class="sec"><span class="n">Task 1 ·</span><h2>Laboratory</h2><span class="sub">one visit for a blood draw · fasting · by 11 Aug</span></div><div class="mxw fit"><table class="tbl"><tr><th>What</th><th>Role</th><th>What for</th></tr><tr><td class="n">Fasting glucose · HbA1c · fasting insulin</td><td><span class="role par">EXPLAINS</span></td><td>glucose has been rising since 2024; with insulin resistance the approach to fat is different — this decides the configuration. HbA1c — never measured.</td></tr><tr><td class="n">Vitamin D · ferritin · B12</td><td><span class="role par">RESOURCE</span></td><td>deficits that can stop the plan working; vitamin D taken in winter only, never measured.</td></tr><tr><td class="n">ALT, AST · full blood count · creatinine and eGFR</td><td><span class="role bd">SAFETY</span></td><td>ALT was at the upper edge in 05.2026 — a current value is needed before the start.</td></tr><tr><td class="n">TSH</td><td><span class="role par">EXPLAINS</span></td><td>one point from 2024; a slow thyroid changes the plan. Free T4 — only if TSH is outside the range or by the physician’s decision.</td></tr><tr><td class="n">Lipids</td><td><span class="role par">EXPLAINS</span></td><td><span style="color:var(--muted)">already have · 05.2026 — not repeated; reassessed after the cycle.</span></td></tr></table></div><div class="bx line" style="margin-top:10px"><div class="k">Preparation</div><p>Morning, fasting 10–12 h, water allowed. No alcohol the day before. Intense training can affect results — tell the laboratory about recent sessions; the pause is agreed with the physician. Do not stop medicines on your own — write down what and when you took. Preferably the same laboratory as before. Record the time of the draw: the result is read together with the conditions.</p></div><div class="sec"><span class="n">Task 2 ·</span><h2>Clinic</h2><span class="sub">one visit · 30–40 minutes · by 11 Aug</span></div><div class="mxw fit"><table class="tbl"><tr><th>What</th><th>Role</th><th>What for</th></tr><tr><td class="n">Body composition — InBody (body fat %, fat mass, visceral fat)</td><td><span class="role goal">GOAL MEASURE</span></td><td>the measure of the goal — without it the forecast cannot be recorded.</td></tr><tr><td class="n">Skeletal muscle mass · hand grip</td><td><span class="role bd">BOUNDARY</span></td><td>the boundary of the cycle as a number; muscle not below it. Strength — separately from mass.</td></tr><tr><td class="n">Waist</td><td><span class="role goal">GOAL MEASURE</span></td><td>additional measure of volume change; read together with body composition.</td></tr><tr><td class="n">Blood pressure</td><td><span class="role bd">SAFETY</span></td><td>no measured point in the records — a first standard point is needed.</td></tr></table></div><div class="bx line" style="margin-top:10px"><div class="k">Preparation</div><p>Morning, fasted, after the bathroom, before coffee and training; no alcohol or sauna for 24 h. The same device and operator at the next measurements. Grip — seated, elbow at a right angle, three attempts, the best is recorded. Blood pressure — after 5 minutes seated, no coffee within an hour.</p></div><div class="grid2" style="margin-top:12px"><div class="bx"><div class="k">At home · before the start — nothing</div><p>No questionnaires or diaries for the assessment. Home measurements belong to the cycle, not to the assessment: a 7-day blood-pressure protocol and a sleep diary appear in the Action Plan, after the start, on the phone, no printing.</p></div><div class="bx"><div class="k">What you take now · nothing to change</div><p>Vitamin D3 2000 IU, winter only — take as usual, after the blood draw on the day of the test; note the day and time of the previous dose. No medicines.</p><p>Do not stop, skip or move medicines or supplements on your own for the sake of a test. If a test needs a pause, the physician agrees it in advance.</p></div></div><div class="plate" style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px"><div><div class="k">Results</div><p><b style="color:#fff">by 11 Aug</b> — send the physician the laboratory results and the body-composition printout, photos or files, in one message.</p></div><div><div class="k">Contact · 12 Aug</div><p>Dynamics · Baseline — the start point. Action Plan with the forecast recorded before the first action — the physician approves, you confirm.</p></div><div><div class="k">If something does not work out</div><p>Write to the physician — a replacement or a new order is agreed; nothing is skipped silently.</p></div></div><div class="pb"></div><div class="sec"><h2>Why exactly this</h2><span class="sub">for the goal we look not at “everything” but at what answers it</span></div><div class="grid2"><div class="bx"><div class="k">Goal measure · Adiposity</div><b class="t">Body fat, not weight.</b><p>Weight does not distinguish fat from muscle, so it does not count — it stays as context. Body fat %, visceral fat and waist are measured under standard conditions for the first time.</p></div><div class="bx"><div class="k">Boundary · Muscle</div><b class="t">Muscle not below start.</b><p>His condition “without losing muscle” becomes a number after the measurement. Mass and grip are measured separately: mass can hold while strength falls.</p></div><div class="bx"><div class="k">Explains · Glycaemic · Thyroid</div><b class="t">What changes the Action Plan.</b><p>Glucose has been rising since 2024 — this cycle needs its own point, together with insulin and HbA1c: with insulin resistance the approach to fat is different. TSH — one point from 2024; a slow thyroid changes the plan. Each item here passed the filter: it proves the result, changes the plan or clears the start.</p></div><div class="bx"><div class="k">Resource · Safety</div><b class="t">Without what the plan will not work, and what can stop it.</b><p>Vitamin D, ferritin, B12 — possible deficits that affect energy and adherence. ALT, AST, blood count, kidneys, blood pressure — safety of actions: not part of the result, but they can stop the cycle.</p></div></div><div class="grid2" style="margin-top:12px"><div class="bx line"><div class="k">Used as history</div><p>Weight and body fat — four gym points. Glucose — three points. Lipids — three points. TSH, testosterone — one point each. They show the direction; they do not enter the start point.</p></div><div class="bx line"><div class="k">Updated for the decision now</div><p>Glucose — a new draw together with insulin and HbA1c. ALT, AST, blood count, creatinine — the last are from 05.2026; safety needs current values. TSH — current. Body fat, muscle, waist, blood pressure — measured under standard conditions for the first time.</p></div></div><div class="bx" style="margin-top:12px"><div class="k">What is not here — and why</div><p>Sleep oximetry, cortisol, a full androgen panel or an energy scale are added only when the chosen measurable route needs them. The request “more energy” does not launch them automatically: energy stays part of his request and is read as context in this cycle, but it does not become a second goal and does not enter Verification. It can return as a goal in the next cycle.</p></div><div class="svc">Your physician · name and clinic appear here · 05.08.2026 · <span style="letter-spacing:.06em;font-weight:600">Powered by Trajectories</span></div><div class="footrow"><div class="foot">Assessment Plan · Synthetic case · Cycle 01 · drawn up 05.08.2026 The set was proposed by the method for the goal; the physician’s decisions are in the Action Plan. <b class="demo">DEMO CASE · illustrative · prescriptions must not be copied.</b> Synthetic data: values are illustrative, not from a real client, and do not transfer to any case. Not a diagnosis or a prescription. </div><div class="seal"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gs1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F9466"/><stop offset="0.55" stop-color="#0F7A5A"/><stop offset="1" stop-color="#0B5A42"/></linearGradient></defs><rect width="100" height="100" rx="22.4" fill="url(#gs1)"/><path d="M23 69 C40 69 45 45 61 37" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/><circle cx="74" cy="32" r="6.375" fill="#fff"/></svg></div></div></div></body></html>

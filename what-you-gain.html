@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What you gain — Trajectories</title>
+<meta name="description" content="Don't take our word for it. Experience one cycle — then decide what comes next.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+<script>
+try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}
+addEventListener('load',function(){if(location.hash)return;window.scrollTo(0,0);requestAnimationFrame(function(){window.scrollTo(0,0);});});
+</script>
+<style>
+.kicker { text-align: center; font-family: var(--display); font-weight: 600; font-size: clamp(1rem, 3.6vw, 1.2rem); color: var(--muted); letter-spacing: -0.01em; max-width: 32rem; }
+  /* 1 · four gains */
+  .gains { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; width: 100%; max-width: 34rem; }
+  .gains > div { border: 1px solid var(--line); border-radius: 16px; background: var(--bg); padding: 0.95rem 0.9rem 1rem; display: grid; gap: 0.35rem; align-content: start; }
+  .gains .n { width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 0.78rem; }
+  .gains .t { font-family: var(--display); font-weight: 700; font-size: 1.12rem; letter-spacing: -0.015em; line-height: 1.2; }
+  .gains .d { font-size: 0.86rem; color: var(--muted); line-height: 1.38; }
+  .gains .d b { color: var(--ink); font-weight: 600; }
+  .cap { text-align: center; font-family: var(--display); font-weight: 700; font-size: clamp(1.05rem, 4vw, 1.35rem); letter-spacing: -0.02em; line-height: 1.25; max-width: 30rem; }
+  .cap small { display: block; font-family: var(--body); font-weight: 400; font-size: 0.86rem; color: var(--muted); margin-top: 0.3rem; letter-spacing: 0; }
+  /* 2 · three doors */
+  .doors { display: grid; gap: 0.7rem; width: 100%; max-width: 34rem; }
+  .door { border: 1px solid var(--line); border-radius: 18px; background: var(--bg); padding: 1rem 1rem 1rem; display: grid; grid-template-columns: 2.4rem 1fr; gap: 0.3rem 0.9rem; align-items: start; }
+  .door.rec { border: 1.5px solid var(--accent); }
+  .door .n { width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 2px solid var(--ink); display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 0.85rem; grid-row: span 3; }
+  .door.rec .n { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .door .t { font-family: var(--display); font-weight: 700; font-size: 1.2rem; letter-spacing: -0.015em; line-height: 1.2; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+  .door .t .tag { font-family: var(--body); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 0.15rem 0.5rem; }
+  .door .d { font-size: 0.92rem; color: var(--muted); line-height: 1.4; }
+  .door .d b { color: var(--ink); font-weight: 600; }
+  .door .a { padding-top: 0.3rem; }
+  .door .a a { font-size: 0.92rem; font-weight: 600; color: var(--accent); text-decoration: none; }
+  .faq { display: grid; gap: 0.6rem; width: 100%; max-width: 34rem; }
+  .faq > div { display: grid; gap: 0.15rem; padding: 0.7rem 0; border-top: 1px solid var(--line); }
+  .faq b { font-family: var(--display); font-weight: 700; font-size: 1rem; }
+  .faq span { font-size: 0.9rem; color: var(--muted); line-height: 1.4; }
+  /* 3 · entry form */
+  form { width: 100%; max-width: 30rem; display: grid; gap: 0.6rem; }
+  label { display: grid; gap: 0.25rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  input, select { font: inherit; font-size: 1rem; padding: 0.7rem 0.8rem; border: 1px solid var(--line2); border-radius: 12px; background: var(--bg); color: var(--ink); width: 100%; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+  .submit { appearance: none; border: 0; font: inherit; font-weight: 600; font-size: 1rem; padding: 0.85rem 1.3rem; border-radius: 999px; background: var(--accent); color: var(--accent-ink); cursor: pointer; }
+
+  .demonote { display: inline-block; margin: 0.2rem 0 0.9rem; padding: 0.35rem 0.7rem; border-radius: 8px; background: var(--accent-soft); color: var(--accent); font-size: 0.82rem; font-weight: 600; }
+  /* Behind Trajectories · compact founder block */
+  .fcard { display: grid; grid-template-columns: auto 1fr; gap: 1.6rem; align-items: center; max-width: 42rem; margin-top: 0.4rem; }
+  .fportrait { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); display: block; }
+  .fname { font-family: 'Inter Tight', sans-serif; font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; }
+  .frole { font-size: 0.82rem; font-weight: 600; color: var(--muted); margin-top: 0.1rem; }
+  .fline { font-size: 0.95rem; color: var(--ink); margin: 0.6rem 0 0.5rem; max-width: 30rem; }
+  .fline b { font-weight: 600; }
+  .flink { font-size: 0.86rem; }
+  @media (max-width: 560px) { .fcard { grid-template-columns: 1fr; gap: 0.8rem; } }
+
+  /* desktop — a fuller frame; prose stays at a readable measure */
+  @media (min-width: 1000px) {
+    .wrap { max-width: 58rem; }
+    .fig, .pair, .steps, .who, .layers, .gains, .doors, .faq, .goals,
+    .demo, .wishes, .qa, .thread, .mom, .buy, .gal, .one { max-width: 50rem; }
+    .cat, .kicker { max-width: 46rem; }
+    .sub { max-width: 42rem; }
+    .def, .cap { max-width: 42rem; }
+    .path { max-width: 40rem; }
+    form { max-width: 34rem; }
+  }
+  @media (min-width: 1440px) {
+    .wrap { max-width: 66rem; }
+    .fig, .pair, .steps, .who, .layers, .gains, .doors, .faq, .goals,
+    .demo, .wishes, .qa, .thread, .mom, .buy, .gal, .one { max-width: 58rem; }
+    .sub { max-width: 44rem; }
+    .def, .cap { max-width: 46rem; }
+  }
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect width='22' height='22' rx='6' fill='%230F7A5A'/%3E%3Cpath d='M4.5 16 C 8 15.5, 9 9.5, 13.5 8' stroke='white' stroke-width='2.2' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='16.5' cy='5.5' r='1.9' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M23 69 C40 69 45 45 61 37" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/><circle cx="74" cy="32" r="6.375" fill="#fff"/></svg></span>Trajectories</a>
+    <nav class="nav" aria-label="Pages"><a href="how-it-works.html">How it works</a><a href="for-your-practice.html">For your practice</a><a href="for-your-clients.html">For your clients</a><a href="case-examples.html">Case examples</a><a href="what-you-gain.html" aria-current="page">What you gain</a></nav>
+    <div class="right">
+      <a class="pill" href="#doors">Get started →</a>
+      <button class="menu" data-open="d-menu" aria-label="Menu"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M2 8h12M2 12h12"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- 1 · four gains -->
+<section class="scene">
+  <div class="wrap">
+    <div class="eyebrow">What you gain</div>
+    <h1 style="font-size:clamp(2.3rem, 8.6vw, 4rem)">Don't take our word for it. Experience one cycle.</h1>
+    <p class="kicker">See what we prepare. Make your own decisions. Judge the result on your own numbers.</p>
+    <div class="actions">
+      <a class="btn" href="#doors">Get started</a>
+      <a class="link" href="#judge">What you will be able to judge →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · what you will be able to judge -->
+<section class="scene alt" id="judge">
+  <div class="wrap">
+    <div class="eyebrow">What you will be able to judge</div>
+    <h2>Make every cycle work for your practice.</h2>
+    <div class="gains">
+      <div><span class="n">1</span><span class="t">More time for medicine.</span><span class="d">Six preparations off your desk. Your attention on the decision — and on the client.</span></div>
+      <div><span class="n">2</span><span class="t">Fewer blind spots.</span><span class="d">A recorded expectation, safety limits and a verification: <b>deviations become visible at verification</b> — and you are never alone with the uncertainty.</span></div>
+      <div><span class="n">3</span><span class="t">A result your clients can see and understand.</span><span class="d">Everyone promises longevity. Many sell a check-up. Few hand over a plan and a verification. <b>Your client leaves with all of it, under your name.</b></span></div>
+      <div><span class="n">4</span><span class="t">A practice that learns.</span><span class="d">Every cycle — successful or not — becomes recorded experience. <b>Yours to use</b>, not lost in a closed chart.</span></div>
+    </div>
+    <p class="cap">Your expertise becomes the capital of your practice.<small>Recorded, verifiable, growing with every cycle — successful or not.</small></p>
+    <div class="actions">
+      <a class="btn" href="#doors">Get started</a>
+      <a class="link" href="#doors">Three ways to start →</a>
+    </div>
+  </div>
+</section>
+
+<!-- founder -->
+<section class="scene alt" id="founder">
+  <div class="wrap">
+    <div class="eyebrow">Behind Trajectories</div>
+    <div class="fcard">
+      <img class="fportrait" src="founder.jpg" alt="Yevgen Shagov" width="128" height="128">
+      <div class="fbody">
+        <div class="fname">Yevgen Shagov, MD, PhD</div>
+        <div class="frole">Physician · Healthcare Founder · Educator</div>
+        <p class="fline">Built and led medical practices in Ukraine. Years of clinical work, teaching and operating through war shaped one conviction: <b>good care must learn from its results.</b> Now based in Dubai.</p>
+        <a class="link flink" href="https://www.linkedin.com/in/shgv">Professional profile →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · three doors -->
+<section class="scene" id="doors">
+  <div class="wrap">
+    <div class="eyebrow">How to start</div>
+    <h2>Experience it. Verify it.<br>Decide what comes next.</h2>
+    <div class="doors">
+      <div class="door rec">
+        <span class="n">01</span>
+        <span class="t">Start with yourself <span class="tag">Recommended for physicians</span></span>
+        <span class="d">One complete cycle as a client, <b>with appropriate clinical oversight</b> — we prepare every sheet. Judge the process, the documents and the verification on your own results. Then bring it to your practice.</span>
+        <span class="a"><a href="#form" data-door="1">Request terms →</a></span>
+      </div>
+      <div class="door">
+        <span class="n">02</span>
+        <span class="t">Start with one client</span>
+        <span class="d">Your client, your decisions, our support. One goal, one cycle, one verified answer. <b>Clinical decisions and safety oversight stay in your practice.</b></span>
+        <span class="a"><a href="#form" data-door="2">Request terms →</a></span>
+      </div>
+      <div class="door">
+        <span class="n">03</span>
+        <span class="t">Start a clinic pilot</span>
+        <span class="d">Introduce your physicians and go through a cycle with them. <b>One physician, one client, one verified cycle</b> — then decide about the rest. From there it can grow into long-term support — linked cycles over the following 9–12 months, each verified before the next, so there is no year-long commitment to find out whether it works. Clinical responsibility stays where it is licensed: with you or your physicians.</span>
+        <span class="a"><a href="#form" data-door="3">Request terms →</a></span>
+      </div>
+    </div>
+    <div class="faq">
+      <div><b>What is in the first cycle?</b><span>One goal, one full cycle, all five sheets and the verification — the same as any client receives.</span></div>
+      <div><b>What is paid, and to whom?</b><span>The cycle is paid, like any other. Tests and examinations go through your own lab and practice, separately.</span></div>
+      <div><b>When do we decide what's next?</b><span>At the verification — with the result in hand, not before.</span></div>
+    </div>
+    <p class="tiny">Terms depend on your country and follow once you choose a door.</p>
+  </div>
+</section>
+
+<!-- 3 · entry -->
+<section class="scene alt" id="form">
+  <div class="wrap">
+    <div class="eyebrow">Request terms</div>
+    <h2>Tell us where you practice.</h2>
+    <form id="req" onsubmit="event.preventDefault(); document.getElementById('waBtn').click();">
+      <div class="row2">
+        <label>Name<input type="text" name="name" autocomplete="name"></label>
+        <label>Email<input type="email" name="email" autocomplete="email"></label>
+      </div>
+      <div class="row2">
+        <label>Country<input type="text" name="country"></label>
+        <label>I am<select name="role"><option>A physician</option><option>A clinic owner</option><option>A medical group</option></select></label>
+      </div>
+      <label>How I want to start<select name="door" id="door"><option value="1">01 · Start with yourself</option><option value="2">02 · Start with one client</option><option value="3">03 · Start a clinic pilot</option></select></label>
+      <a id="waBtn" class="submit" href="https://wa.me/971504958978" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none">Continue in WhatsApp</a>
+      <a id="mailBtn" class="submit" href="mailto:yevgen@shagov.pro" style="display:block;text-align:center;text-decoration:none;background:transparent;color:var(--accent);border:1.5px solid var(--accent);box-shadow:none">Send via email</a>
+      <p class="tiny" style="text-align:left">Both open a ready message with your details — you confirm sending. Or write directly: <a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a> · WhatsApp <a href="https://wa.me/971504958978" target="_blank" rel="noopener">+971 50 495 8978</a></p>
+      <p class="tiny" style="text-align:left"><b>What happens next:</b> you receive a personal offer — the terms for your country, what the cycle includes, and how it starts. No newsletter, no calls you did not ask for.</p>
+    </form>
+  </div>
+</section>
+
+<!-- proof -->
+<section class="scene" id="proof">
+  <div class="wrap">
+    <p class="tiny" style="max-width:34rem"><b style="color:var(--ink)">Physician-built.</b> Clinical responsibility for every cycle stays with the licensed treating physician.</p>
+    <div class="proof"><span>Physician-built</span><span>Forecast recorded in advance</span><span>Client-ready documents, under your name</span></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="slogan">Trajectories™ — Forecast. Act. Verify.</span>
+    <nav class="fnav" aria-label="Site"><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="for-your-practice.html">For your practice</a><a href="for-your-clients.html">For your clients</a><a href="case-examples.html">Case examples</a><a href="what-you-gain.html" aria-current="page">What you gain</a></nav>
+    <span class="tiny">For independent physicians, clinics and medical groups. Clinical decisions remain with the licensed treating physician.</span>
+    <span class="tiny fcontact"><a href="https://wa.me/971504958978" target="_blank" rel="noopener">WhatsApp +971 50 495 8978</a> · <a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a> · <a href="https://shagov.pro/meet" target="_blank" rel="noopener">Founder: Yevgen Shagov →</a></span>
+    <span class="tiny">Trajectories L.L.C-FZ · Dubai, United Arab Emirates</span>
+  </div>
+</footer>
+
+<dialog id="d-menu"><div class="dlg">
+  <div class="hd"><span class="nm">Trajectories</span><button class="x" data-close aria-label="Close">×</button></div>
+  <nav class="mlist" aria-label="Pages"><a href="index.html">Home<small>01</small></a><a href="how-it-works.html">How it works<small>02</small></a><a href="for-your-practice.html">For your practice<small>03</small></a><a href="for-your-clients.html">For your clients<small>04</small></a><a href="case-examples.html">Case examples<small>05</small></a><a href="what-you-gain.html" aria-current="page">What you gain<small>06</small></a></nav>
+  <div class="mgo"><a class="btn" href="#doors">Get started</a><span class="tiny" style="text-align:left">Experience it. Verify it. Decide what comes next.</span><span class="tiny fcontact" style="text-align:left"><a href="https://wa.me/971504958978" target="_blank" rel="noopener">WhatsApp +971 50 495 8978</a> · <a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a> · <a href="https://shagov.pro/meet" target="_blank" rel="noopener">Founder: Yevgen Shagov →</a></span></div>
+</div></dialog>
+<script>
+  function reqLinks(){
+    var f=document.getElementById('req'), e=f.elements;
+    var door=e['door'].options[e['door'].selectedIndex].text;
+    var t='Hello Yevgen, I would like to discuss Trajectories.\nName: '+e['name'].value+'\nEmail: '+e['email'].value+'\nCountry: '+e['country'].value+'\nI am: '+e['role'].value+'\nHow I want to start: '+door;
+    document.getElementById('waBtn').href='https://wa.me/971504958978?text='+encodeURIComponent(t);
+    document.getElementById('mailBtn').href='mailto:yevgen@shagov.pro?subject='+encodeURIComponent('Trajectories — request terms')+'&body='+encodeURIComponent(t);
+  }
+  document.getElementById('req').addEventListener('input', reqLinks);
+  document.getElementById('req').addEventListener('change', reqLinks);
+  document.querySelectorAll('[data-door]').forEach(function(a){ a.addEventListener('click', function(){ setTimeout(reqLinks, 0); }); });
+  reqLinks();
+  // the door you chose is carried into the form
+  document.querySelectorAll('[data-door]').forEach(a => a.addEventListener('click', () => { document.getElementById('door').value = a.dataset.door; }));
+  document.querySelectorAll('a.btn[href="#doors"], a.pill[href="#doors"], #d-menu a.btn').forEach(a => a.addEventListener('click', () => { document.getElementById('door').value = '1'; }));
+</script>
+<script>
+  document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => { const d = document.getElementById(b.dataset.open); if (d && !d.open) d.showModal(); }));
+  document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
+  document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
+  document.querySelectorAll('#d-menu a').forEach(a => a.addEventListener('click', () => document.getElementById('d-menu').close()));
+</script>
+</body>
+</html>

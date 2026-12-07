@@ -3,121 +3,268 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trajectories — Longevity is the promise. Results are the proof.</title>
+<meta name="description" content="A follow-up platform for physicians and clinics: the expected result recorded before treatment, and verified against it afterwards.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+<script>
+try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}
+addEventListener('load',function(){if(location.hash)return;window.scrollTo(0,0);requestAnimationFrame(function(){window.scrollTo(0,0);});});
+</script>
+<style>
+
+
+  /* desktop — a fuller frame; prose stays at a readable measure */
+  @media (min-width: 1000px) {
+    .wrap { max-width: 58rem; }
+    .fig, .pair, .steps, .who, .layers, .gains, .doors, .faq, .goals,
+    .demo, .wishes, .qa, .thread, .mom, .buy, .gal, .one { max-width: 50rem; }
+    .cat, .kicker { max-width: 46rem; }
+    .sub { max-width: 42rem; }
+    .def, .cap { max-width: 42rem; }
+    .path { max-width: 40rem; }
+    form { max-width: 34rem; }
+  }
+  @media (min-width: 1440px) {
+    .wrap { max-width: 66rem; }
+    .fig, .pair, .steps, .who, .layers, .gains, .doors, .faq, .goals,
+    .demo, .wishes, .qa, .thread, .mom, .buy, .gal, .one { max-width: 58rem; }
+    .sub { max-width: 44rem; }
+    .def, .cap { max-width: 46rem; }
+  }
+</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect width='22' height='22' rx='6' fill='%230F7A5A'/%3E%3Cpath d='M4.5 16 C 8 15.5, 9 9.5, 13.5 8' stroke='white' stroke-width='2.2' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='16.5' cy='5.5' r='1.9' fill='white'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Trajectories">
-<meta property="og:title" content="Trajectories — Forecast · Act · Verify">
-<meta property="og:description" content="A system for physicians and clinics. Founded by Yevgen Shagov, MD, PhD. Currently in pilot development.">
+<meta property="og:title" content="Trajectories — Longevity is the promise. Results are the proof.">
+<meta property="og:description" content="A follow-up platform for physicians and clinics: the expected result recorded before treatment, and verified against it afterwards.">
 <meta property="og:url" content="https://trajectories.health/">
 <meta property="og:image" content="https://trajectories.health/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://trajectories.health/og.png">
-<title>Trajectories</title>
-<meta name="description" content="Trajectories — a system for physicians and clinics. Currently in pilot development.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&display=swap">
-<style>
-  /* Layout: one quiet screen — mark, name, slogan, one sentence, founder, contact. Same tokens as the full site. */
-  :root {
-    --bg: #FFFFFF; --bg2: #F6F6F4; --ink: #0E1416; --muted: #6B7072; --line: #E6E6E2; --line2: #D9DAD6;
-    --accent: #0F7A5A; --accent-ink: #FFFFFF; --accent-soft: #DDEFE6;
-    --display: "Inter Tight", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-    --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #0E1416; --bg2: #141A1B; --ink: #EEF1EE; --muted: #9A9EA0; --line: #2A3233; --line2: #3A4446;
-      --accent: #3DB68C; --accent-ink: #0B1A14; --accent-soft: #173128; color-scheme: dark;
-    }
-  }
-  :root[data-theme="dark"] {
-    --bg: #0E1416; --bg2: #141A1B; --ink: #EEF1EE; --muted: #9A9EA0; --line: #2A3233; --line2: #3A4446;
-    --accent: #3DB68C; --accent-ink: #0B1A14; --accent-soft: #173128; color-scheme: dark;
-  }
-  * { box-sizing: border-box; }
-  [hidden] { display: none !important; }
-  html, body { min-height: 100%; }
-  body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.5; margin: 0;
-    display: flex; flex-direction: column; min-height: 100vh; }
-  .wrap { width: 100%; max-width: 40rem; margin-inline: auto;
-    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-  header .wrap { display: flex; justify-content: flex-end; padding-block: 1rem; }
-  .langsw { appearance: none; display: inline-flex; align-items: center; gap: 0.35rem; font: 600 0.8rem var(--body); color: var(--ink);
-    border: 1px solid var(--line2); border-radius: 999px; padding: 0.32rem 0.72rem; background: var(--bg); cursor: pointer; }
-  .langsw:hover { border-color: var(--accent); color: var(--accent); }
-  .langsw svg { width: 15px; height: 15px; }
-  main { flex: 1; display: grid; align-items: center; }
-  main .wrap { display: grid; gap: 1.4rem; justify-items: center; text-align: center; padding-block: 3rem 4rem; }
-  .mark { width: 64px; height: 64px; border-radius: 18px; background: var(--accent); display: block; }
-  .mark svg { width: 100%; height: 100%; display: block; }
-  h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2.2rem, 9vw, 3.6rem); letter-spacing: 0.08em; text-transform: uppercase; margin: 0; line-height: 1; }
-  h1 sup { font-size: 0.32em; letter-spacing: 0; vertical-align: 1.9em; margin-left: 0.15em; font-weight: 600; color: var(--muted); }
-  .slogan { font-family: var(--display); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.22em; color: var(--accent); }
-  .lead { font-family: var(--display); font-weight: 700; font-size: clamp(1.3rem, 4.8vw, 1.75rem); letter-spacing: -0.02em; line-height: 1.2; margin: 0.6rem 0 0; text-wrap: balance; }
-  .body { color: var(--muted); font-size: clamp(1rem, 3.5vw, 1.15rem); max-width: 30rem; margin: 0; text-wrap: pretty; }
-  .meta { display: grid; gap: 0.35rem; margin-top: 0.8rem; padding-top: 1.4rem; border-top: 1px solid var(--line); width: 100%; max-width: 26rem; font-size: 0.95rem; }
-  .meta b { font-weight: 600; }
-  .status { display: inline-flex; align-items: center; gap: 0.45rem; justify-self: center; font-size: 0.8rem; font-weight: 600; color: var(--accent);
-    background: var(--accent-soft); border-radius: 999px; padding: 0.3rem 0.8rem; }
-  .status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
-  .contact { margin-top: 0.4rem; color: var(--muted); font-size: 0.9rem; }
-  .contact span.mail { color: var(--ink); font-weight: 600; user-select: all; }
-  a { color: var(--accent); font-weight: 600; text-decoration: none; }
-  a:focus-visible, .langsw:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-  footer { border-top: 1px solid var(--line); }
-  footer .wrap { padding-block: 1.2rem 1.6rem; text-align: center; font-size: 0.76rem; color: var(--muted); }
-</style>
 </head>
 <body>
-
-<header><div class="wrap">
-  <button class="langsw" id="langsw" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.8 2.6 15.4 0 18"/><path d="M12 3c-2.6 2.8-2.6 15.4 0 18"/></svg><span id="langlabel">Українською</span></button>
-</div></header>
-
-<main><div class="wrap">
-  <span class="mark" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M4.5 16 C 8 15.5, 9 9.5, 13.5 8" stroke="#fff" stroke-width="2.2" stroke-linecap="round" fill="none"/><circle cx="16.5" cy="5.5" r="1.9" fill="#fff"/></svg></span>
-  <h1>Trajectories<sup>™</sup></h1>
-  <div class="slogan">FORECAST · ACT · VERIFY</div>
-
-  <div lang="en" data-l="en">
-    <p class="lead">A system for physicians and clinics.</p>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M23 69 C40 69 45 45 61 37" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/><circle cx="74" cy="32" r="6.375" fill="#fff"/></svg></span>Trajectories</a>
+    <nav class="nav" aria-label="Pages"><a href="how-it-works.html">How it works</a><a href="for-your-practice.html">For your practice</a><a href="for-your-clients.html">For your clients</a><a href="case-examples.html">Case examples</a><a href="what-you-gain.html">What you gain</a></nav>
+    <div class="right">
+      <a class="pill" href="what-you-gain.html#doors">Get started →</a>
+      <button class="menu" data-open="d-menu" aria-label="Menu"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M2 8h12M2 12h12"/></svg></button>
+    </div>
   </div>
-  <div lang="uk" data-l="uk" hidden>
-    <p class="lead">Система для лікарів і клінік.</p>
+</header>
+
+<main>
+
+<!-- SCENE 1 · life -->
+<section class="scene">
+  <div class="wrap">
+    <div class="eyebrow">A follow-up platform for physicians &amp; clinics</div>
+    <h1>Longevity is the promise.<br>Results are the proof.</h1>
+    <p class="cat">Your clients want to feel better now. We help you forecast, guide and verify their progress — in 8–12-week cycles that build into a trajectory over months, not a one-time course. Your decisions, your name on every document; the system is ours to run.</p>
+    <div class="fig">
+      <svg viewBox="0 0 360 244" role="img" aria-label="Health and function over age: peak near 25, the client at 35–45, a green jump measurable in 8 weeks; the old trajectory ends at 75, the new one later — a vertical gap marked fewer diseases and a horizontal gap marked a longer life">
+        <line x1="34" y1="184" x2="340" y2="184" stroke="var(--line)"/>
+        <g stroke="var(--line)"><path d="M34 184 v4 M102 184 v4 M170 184 v4 M238 184 v4 M306 184 v4"/></g>
+        <g font-size="9" fill="var(--muted)" text-anchor="middle">
+          <text x="34" y="198">0</text><text x="102" y="198">25</text><text x="170" y="198">50</text><text x="238" y="198">75</text><text x="306" y="198">100</text>
+        </g>
+        <text x="340" y="178" font-size="9" fill="var(--muted)" text-anchor="end">age</text>
+        <text x="34" y="20" font-size="9" fill="var(--muted)">health &amp; function · schematic, not a forecast</text>
+        <!-- the usual trajectory: ends at 75 -->
+        <path d="M34 184 C 60 108, 84 60, 104 56 C 148 58, 194 116, 238 184" fill="none" stroke="var(--line2)" stroke-width="3"/>
+        <path d="M34 184 C 60 108, 84 60, 104 56 C 122 57, 136 64, 146 72" fill="none" stroke="var(--ink)" stroke-width="3"/>
+        <text x="88" y="42" font-size="9" fill="var(--muted)">peak ~25</text>
+        <!-- the new trajectory: the same line, reaching the ground later -->
+        <path d="M146 72 C 196 94, 252 136, 306 184" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-dasharray="3 4"/>
+        <!-- wish 2 · the vertical gap at 75: label above, dimension line between the two trajectories -->
+        <text x="206" y="86" font-size="11" fill="var(--ink)" font-weight="700">2 · Fewer diseases</text>
+        <text x="206" y="98" font-size="9" fill="var(--muted)">takes years to see</text>
+        <path d="M238 102 V128" stroke="var(--muted)" stroke-width="0.8"/>
+        <path d="M238 132 V180" stroke="var(--ink)" stroke-width="1.4"/>
+        <polygon points="238,128 234.5,135 241.5,135" fill="var(--ink)"/>
+        <polygon points="238,184 234.5,177 241.5,177" fill="var(--ink)"/>
+        <!-- wish 3 · the horizontal gap on the ground: dimension line under the axis -->
+        <path d="M238 201 V216 M306 201 V216" stroke="var(--muted)" stroke-width="0.8"/>
+        <path d="M243 210 H301" stroke="var(--ink)" stroke-width="1.4"/>
+        <polygon points="238,210 245,206.5 245,213.5" fill="var(--ink)"/>
+        <polygon points="306,210 299,206.5 299,213.5" fill="var(--ink)"/>
+        <text x="272" y="229" font-size="11" fill="var(--ink)" font-weight="700" text-anchor="middle">3 · A longer life</text>
+        <text x="272" y="240" font-size="9" fill="var(--muted)" text-anchor="middle">takes years to see</text>
+        <!-- the jump, with its safety limit -->
+        <polygon points="146,72 190,42 190,60" fill="var(--accent-soft)"/>
+        <path d="M146 72 L184 46" stroke="var(--accent)" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <polygon points="187,44 175,46 182,54" fill="var(--accent)"/>
+        <path d="M150 80 L196 54" stroke="var(--red)" stroke-width="1.4" stroke-dasharray="3 3" fill="none"/>
+        <text x="198" y="66" font-size="8" fill="var(--red)">safety limit</text>
+        <circle cx="146" cy="72" r="5.5" fill="var(--ink)"/>
+        <text x="80" y="108" font-size="10" fill="var(--ink)" font-weight="600">your client · 35–45</text>
+        <text x="196" y="36" font-size="11" fill="var(--accent)" font-weight="700">1 · Better now</text>
+        <text x="196" y="48" font-size="9" fill="var(--accent)">energy, body, mind · in 8 weeks</text>
+      </svg>
+      <div class="legend"><span class="ink">where the client is</span><span>measurable in 8 weeks</span><span class="red">safety limit</span><span class="grey">takes years to see</span></div>
+      <p class="sub" style="font-size:0.95rem;padding-top:0.6rem">Three wishes. One of them can be measured in eight weeks — and it is the one that shapes the other two.</p>
+    </div>
+    <div class="actions">
+      <a class="btn" href="what-you-gain.html#doors">Get started</a>
+      <a class="link" href="#cycle">See how it works →</a>
+    </div>
   </div>
+</section>
 
-  <p class="body" lang="en" data-l="en">Trajectories turns a person’s health goal into a measurable cycle, with outcomes evaluated against predefined criteria.</p>
-  <p class="body" lang="uk" data-l="uk" hidden>Trajectories перетворює мету людини щодо здоров’я на вимірюваний цикл, а результат оцінює за заздалегідь визначеними критеріями.</p>
-
-  <div class="meta">
-    <span class="status" data-l="en">Currently in pilot development</span>
-    <span class="status" data-l="uk" hidden>Зараз у пілотній розробці</span>
-    <div data-l="en">Founded by <b>Yevgen Shagov, MD, PhD</b> · <a href="https://shagov.pro" target="_blank" rel="noopener">shagov.pro</a></div>
-    <div data-l="uk" hidden>Засновник — <b>Євген Шагов, к.мед.н.</b> · <a href="https://shagov.pro" target="_blank" rel="noopener">shagov.pro</a></div>
-    <div class="contact" data-l="en">Partnerships: <span class="mail">yevgen@shagov.pro</span></div>
-    <div class="contact" data-l="uk" hidden>Співпраця: <span class="mail">yevgen@shagov.pro</span></div>
+<!-- SCENE 2 · one cycle -->
+<section class="scene alt" id="cycle">
+  <div class="wrap">
+    <div class="eyebrow">What we do</div>
+    <h2>Record the forecast.<br>Before the first action.</h2>
+    <p class="sub">One goal. A measurable target. A boundary we won't sacrifice. Both recorded before the first action — and checked eight weeks later.</p>
+    <div class="pair">
+      <div class="mini">
+        <div class="card-top"><span class="mark" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M23 69 C40 69 45 45 61 37" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/><circle cx="74" cy="32" r="6.375" fill="#fff"/></svg></span>Fat loss · cycle 01</div>
+        <span class="k">Body fat, %</span>
+        <span class="big">30 → 27</span>
+        <svg viewBox="0 0 160 70" role="img" aria-label="Body fat trajectory inside the expected range">
+          <polygon points="8,18 152,38 152,52" fill="var(--accent-soft)"/>
+          <path d="M8 18 L152 38 M8 18 L152 52" stroke="var(--accent)" stroke-width="0.8" stroke-dasharray="2 3" fill="none"/>
+          <path d="M8 18 L152 45" stroke="var(--accent)" stroke-width="2.4" fill="none"/>
+          <circle cx="8" cy="18" r="3.5" fill="var(--ink)"/><circle cx="152" cy="45" r="4.5" fill="var(--accent)"/>
+          <text x="4" y="66" font-size="8" fill="var(--muted)">wk 0</text><text x="136" y="66" font-size="8" fill="var(--muted)">wk 8</text>
+        </svg>
+        <div class="row"><span>expected 26–28 % · recorded 12 Aug</span></div>
+        <div class="row"><b style="color:var(--accent)">within expected range</b></div>
+      </div>
+      <div class="mini">
+        <div class="card-top" style="background:var(--red)"><span class="mark" aria-hidden="true" style="background:rgba(255,255,255,0.22)"><svg viewBox="0 0 100 100"><path d="M23 69 C40 69 45 45 61 37" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/><circle cx="74" cy="32" r="6.375" fill="#fff"/></svg></span>Boundary · must keep</div>
+        <span class="k">Muscle, kg</span>
+        <span class="big" style="color:var(--red)">38.0 → 38.1</span>
+        <svg viewBox="0 0 160 70" role="img" aria-label="Muscle mass trajectory staying above its coral preservation boundary">
+          <rect x="8" y="24" width="144" height="22" fill="var(--red-soft)"/>
+          <path d="M8 24 L152 24" stroke="var(--red)" stroke-width="0.8" stroke-dasharray="2 3" fill="none"/>
+          <path d="M8 46 L152 46" stroke="var(--red)" stroke-width="1.6" stroke-dasharray="3 3" fill="none"/>
+          <text x="80" y="56" font-size="7" fill="var(--red)" text-anchor="middle">boundary · 37.0 kg</text>
+          <path d="M8 34 L152 33" stroke="var(--accent)" stroke-width="2.4" fill="none"/>
+          <circle cx="8" cy="34" r="3.5" fill="var(--ink)"/><circle cx="152" cy="33" r="4.5" fill="var(--accent)"/>
+          <text x="4" y="66" font-size="8" fill="var(--muted)">wk 0</text><text x="136" y="66" font-size="8" fill="var(--muted)">wk 8</text>
+        </svg>
+        <div class="row"><span>must keep · not below 37.0 kg</span></div>
+        <div class="row"><b style="color:var(--red)">boundary kept</b></div>
+      </div>
+    </div>
+    <div class="legend"><span class="band">expected range · recorded in advance</span><span class="red">preservation boundary</span><span>actual · verified 10 Oct</span></div>
+    <h3>Expected before. Verified after.</h3>
+    <p class="sub" style="font-size:0.95rem">Clinical safety is a separate check: the relevant safety markers are verified every cycle. Illustrative values.</p>
+    <p class="tiny">Works the same for every goal on the menu — five for men, five for women. <a class="link" style="font-size:inherit" href="for-your-clients.html">See what your clients come for →</a></p>
   </div>
-</div></main>
+</section>
 
-<footer><div class="wrap">© 2026 Yevgen Shagov. Trajectories™</div></footer>
+<!-- strip · then check -->
+<section class="strip">
+  <div class="wrap">
+    <h3>Then check — against the plan. Not the prettiest number afterwards.</h3>
+  </div>
+</section>
+
+<!-- SCENE 3 · new life -->
+<section class="scene">
+  <div class="wrap">
+    <div class="eyebrow">What it builds</div>
+    <h2>One verified cycle is a result. Repeated cycles build a trajectory.</h2>
+    <div class="fig">
+      <svg viewBox="0 0 360 224" role="img" aria-label="Health and function over age: four measured cycles lift the line above the conventional decline; the continuation stays dashed — not measured, takes years to see">
+        <line x1="34" y1="184" x2="340" y2="184" stroke="var(--line)"/>
+        <g stroke="var(--line)"><path d="M34 184 v4 M102 184 v4 M170 184 v4 M238 184 v4 M306 184 v4"/></g>
+        <g font-size="9" fill="var(--muted)" text-anchor="middle">
+          <text x="34" y="198">0</text><text x="102" y="198">25</text><text x="170" y="198">50</text><text x="238" y="198">75</text><text x="306" y="198">100</text>
+        </g>
+        <text x="340" y="178" font-size="9" fill="var(--muted)" text-anchor="end">age</text>
+        <text x="34" y="20" font-size="9" fill="var(--muted)">health &amp; function · schematic, not a forecast</text>
+        <path d="M34 184 C 60 108, 84 60, 104 56 C 122 57, 136 64, 146 72" fill="none" stroke="var(--ink)" stroke-width="3"/>
+        <path d="M146 72 C 176 98, 207 140, 238 184" fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="3 4"/>
+        <path d="M146 72 L158 65 L170 67 L182 61 L194 63 L206 58 L218 60 L230 55" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="var(--accent)"><circle cx="158" cy="65" r="3.5"/><circle cx="182" cy="61" r="3.5"/><circle cx="206" cy="58" r="3.5"/><circle cx="230" cy="55" r="3.5"/></g>
+        <g font-size="8" fill="var(--accent)" font-weight="600">
+          <text x="152" y="54">1 · 8 wk</text><text x="176" y="50">2 · 16</text><text x="200" y="47">3 · 24</text><text x="224" y="44">4 · 32</text>
+        </g>
+        <path d="M230 55 C 254 66, 276 86, 296 112" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 4"/>
+        <circle cx="146" cy="72" r="5.5" fill="var(--ink)"/>
+        <text x="252" y="40" font-size="10" fill="var(--accent)" font-weight="700">proven now</text>
+        <text x="252" y="52" font-size="9" fill="var(--accent)">four verified cycles</text>
+        <text x="232" y="132" font-size="10" fill="var(--ink)" font-weight="700">takes years to see</text>
+        <text x="232" y="144" font-size="9" fill="var(--muted)">fewer diseases · a longer life</text>
+        <text x="110" y="164" font-size="9" fill="var(--muted)">conventional comparison</text>
+      </svg>
+      <div class="legend"><span>measured cycles</span><span class="dash">not yet measured</span><span class="grey">conventional comparison</span></div>
+    </div>
+    <p class="sub">The eight-week cycle is where you start, not the limit — linked cycles build a months-long trajectory, each step verified, so you never wait a year to find out whether it works. What the cycles change — body composition, strength, metabolic health — is linked across populations to fewer diseases and a longer life. For one person we prove every step; the rest takes years to see.</p>
+  </div>
+</section>
+
+<!-- strip · less admin -->
+<section class="strip alt">
+  <div class="wrap">
+    <div class="eyebrow">Why it's easy to try</div>
+    <h3>Four steps you already do. Two of them the new way.</h3>
+    <p class="sub" style="font-size:0.95rem">We assemble, draft and prepare. You decide. Your name on every document.</p>
+    <div class="steps">
+      <div class="step">Assess</div>
+      <div class="step on">Plan<small>result written first</small></div>
+      <div class="step">Act</div>
+      <div class="step on">Verify<small>checked against it</small></div>
+    </div>
+    <a class="link" href="for-your-practice.html">What changes in your practice →</a>
+  </div>
+</section>
+
+<!-- who it is for · where -->
+<section class="scene">
+  <div class="wrap">
+    <h3>For independent physicians, clinics and medical groups.</h3>
+    <p class="tiny">Built by Yevgen Shagov, MD, PhD — a physician who applies the method to his own health first. <a class="link" style="font-size:inherit" href="what-you-gain.html#founder">Meet the founder →</a></p>
+    <p class="tiny" style="margin-top:0.5rem">Based in Dubai. For physicians and clinics in Dubai and Abu Dhabi.</p>
+  </div>
+</section>
+
+
+<!-- close -->
+<section class="scene alt" id="close">
+  <div class="wrap">
+    <p class="def">Your clients. Your decisions. Our support.</p>
+    <div class="actions">
+      <a class="btn" href="what-you-gain.html#doors">Get started</a>
+      <a class="link" href="how-it-works.html">Next: How it works →</a>
+    </div>
+    <p class="sub" style="font-size:0.98rem">The fastest way to trust it is to run a cycle on yourself first — a real goal, the forecast on paper, the answer in eight weeks.</p>
+    <div class="proof"><span>Physician-built</span><span>Forecast recorded in advance</span><span>Client-ready documents, under your name</span></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="slogan">Trajectories™ — Forecast. Act. Verify.</span>
+    <nav class="fnav" aria-label="Site"><a href="index.html" aria-current="page">Home</a><a href="how-it-works.html">How it works</a><a href="for-your-practice.html">For your practice</a><a href="for-your-clients.html">For your clients</a><a href="case-examples.html">Case examples</a><a href="what-you-gain.html">What you gain</a></nav>
+    <span class="tiny">For independent physicians, clinics and medical groups. Clinical decisions remain with the licensed treating physician.</span>
+    <span class="tiny fcontact"><a href="https://wa.me/971504958978" target="_blank" rel="noopener">WhatsApp +971 50 495 8978</a> · <a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a> · <a href="https://shagov.pro/meet" target="_blank" rel="noopener">Founder: Yevgen Shagov →</a></span>
+    <span class="tiny">Trajectories L.L.C-FZ · Dubai, United Arab Emirates</span>
+    <span class="tiny">Illustrative values.</span>
+  </div>
+</footer>
+
+<dialog id="d-menu"><div class="dlg">
+  <div class="hd"><span class="nm">Trajectories</span><button class="x" data-close aria-label="Close">×</button></div>
+  <nav class="mlist" aria-label="Pages"><a href="index.html" aria-current="page">Home<small>01</small></a><a href="how-it-works.html">How it works<small>02</small></a><a href="for-your-practice.html">For your practice<small>03</small></a><a href="for-your-clients.html">For your clients<small>04</small></a><a href="case-examples.html">Case examples<small>05</small></a><a href="what-you-gain.html">What you gain<small>06</small></a></nav>
+  <div class="mgo"><a class="btn" href="what-you-gain.html#doors">Get started</a><span class="tiny" style="text-align:left">Experience it. Verify it. Decide what comes next.</span><span class="tiny fcontact" style="text-align:left"><a href="https://wa.me/971504958978" target="_blank" rel="noopener">WhatsApp +971 50 495 8978</a> · <a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a> · <a href="https://shagov.pro/meet" target="_blank" rel="noopener">Founder: Yevgen Shagov →</a></span></div>
+</div></dialog>
 
 <script>
-  (function () {
-    var btn = document.getElementById('langsw'), label = document.getElementById('langlabel');
-    function set(l) {
-      document.documentElement.lang = l;
-      document.querySelectorAll('[data-l]').forEach(function (el) { el.hidden = el.getAttribute('data-l') !== l; });
-      label.textContent = l === 'en' ? 'Українською' : 'English';
-      try { localStorage.setItem('trj-lang', l); } catch (e) {}
-    }
-    var start = 'en';
-    try { start = localStorage.getItem('trj-lang') || ((navigator.language || '').slice(0, 2) === 'uk' ? 'uk' : 'en'); } catch (e) {}
-    set(start);
-    btn.addEventListener('click', function () { set(document.documentElement.lang === 'en' ? 'uk' : 'en'); });
-  })();
+  document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => { const d = document.getElementById(b.dataset.open); if (d && !d.open) d.showModal(); }));
+  document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
+  document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
+  document.querySelectorAll('#d-menu a').forEach(a => a.addEventListener('click', () => document.getElementById('d-menu').close()));
 </script>
-
 </body>
 </html>

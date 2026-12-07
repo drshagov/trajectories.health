@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Case examples — Trajectories</title>
+<meta name="description" content="Synthetic case examples: what the physician recorded before the cycle, and what the measurements showed eight weeks later.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+<script>
+try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}
+addEventListener('load',function(){if(location.hash)return;window.scrollTo(0,0);requestAnimationFrame(function(){window.scrollTo(0,0);});});
+</script>
+<style>
+  .kicker { text-align: center; max-width: 42rem; font-family: var(--display); font-weight: 600; font-size: clamp(1rem, 3.6vw, 1.2rem); color: var(--muted); letter-spacing: -0.01em; }
+  .cases { display: grid; gap: 0.9rem; width: 100%; max-width: 40rem; }
+  .case { border: 1px solid var(--line); border-radius: 18px; background: var(--bg); padding: 1.1rem 1.15rem 1.15rem; display: grid; gap: 0.45rem; }
+  .case .area { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+  .case .t { font-family: var(--display); font-weight: 700; font-size: 1.3rem; letter-spacing: -0.015em; line-height: 1.2; }
+  .case .q { font-size: 0.98rem; line-height: 1.4; color: var(--ink); }
+  .case .d { font-size: 0.92rem; line-height: 1.4; color: var(--muted); }
+  .case .facts { display: flex; flex-wrap: wrap; gap: 0.35rem 0.5rem; margin-top: 0.15rem; }
+  .case .facts span { font-size: 0.78rem; font-weight: 600; color: var(--muted); border: 1px solid var(--line2); border-radius: 999px; padding: 0.15rem 0.55rem; }
+  .case .facts span.ok { color: var(--accent); border-color: var(--accent); }
+  .case .facts span.no { color: var(--red); border-color: var(--red); }
+  .case .facts span.na { color: var(--muted); border-color: var(--line2); border-style: dashed; }
+  .case .go { display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; align-items: center; margin-top: 0.4rem; }
+  .case .go .btn { padding: 0.65rem 1.1rem; font-size: 0.95rem; }
+  .case.soon { opacity: 0.55; }
+  .case.soon .go { display: none; }
+  .note { font-size: 0.85rem; color: var(--muted); max-width: 40rem; }
+  @media (min-width: 1000px) { .wrap { max-width: 58rem; } .cases { max-width: 46rem; } }
+</style>
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect width='22' height='22' rx='6' fill='%230F7A5A'/%3E%3Cpath d='M4.5 16 C 8 15.5, 9 9.5, 13.5 8' stroke='white' stroke-width='2.2' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='16.5' cy='5.5' r='1.9' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M23 69 C40 69 45 45 61 37" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/><circle cx="74" cy="32" r="6.375" fill="#fff"/></svg></span>Trajectories</a>
+    <nav class="nav" aria-label="Pages"><a href="how-it-works.html">How it works</a><a href="for-your-practice.html">For your practice</a><a href="for-your-clients.html">For your clients</a><a href="case-examples.html" aria-current="page">Case examples</a><a href="what-you-gain.html">What you gain</a></nav>
+    <div class="right">
+      <a class="pill" href="what-you-gain.html#doors">Get started →</a>
+      <button class="menu" data-open="d-menu" aria-label="Menu"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M2 8h12M2 12h12"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="scene">
+  <div class="wrap">
+    <div class="eyebrow">Case examples</div>
+    <h1 style="font-size:clamp(2.3rem, 8.6vw, 4rem)">See a cycle from the first look to the final verdict.</h1>
+    <p class="kicker">Synthetic cases, built the way a real one runs: the forecast recorded before the first action, then checked against the measurements.</p>
+    <div class="cases">
+      <div class="case">
+        <span class="area">Metabolic health</span>
+        <span class="t">Fat loss without losing muscle</span>
+        <span class="q">Can a client lose fat while keeping muscle?</span>
+        <span class="d">See what the physician recorded before the cycle — and what the measurements showed eight weeks later. Includes a second outcome: why even a good number cannot be confirmed when the control measurement is taken on another device.</span>
+        <span class="facts"><span class="">Man, 44</span><span class="">8 weeks</span><span class="">Forecast 26–28 % body fat</span><span class="ok">Cycle successful</span><span class="na">Second ending: could not verify</span></span>
+        <span class="go"><a class="btn" href="cases/fat-loss/6-verification.html">View verification</a><a class="link" href="cases/fat-loss/index.html">Explore the full case →</a><a class="link" href="cases/fat-loss/7-verification-alternative.html">See the unverifiable outcome →</a></span>
+      </div>
+      <div class="case">
+        <span class="area">Men's health</span>
+        <span class="t">Erectile function (IIEF-EF): 16 → 22</span>
+        <span class="q">Did erectile function reach the level the physician and client agreed on?</span>
+        <span class="d">A man of 42 wants it “like at 35”. For three years the lab form said “normal” — the testosterone series said otherwise. See the safety check before any hormone, the forecast recorded on the IIEF-EF scale, and what the cycle can and cannot prove.</span>
+        <span class="facts"><span class="">Man, 42</span><span class="">8 weeks</span><span class="">Forecast IIEF-EF 21–23</span><span class="ok">Cycle successful</span></span>
+        <span class="go"><a class="btn" href="cases/mens-health/4-verification.html">View verification</a><a class="link" href="cases/mens-health/index.html">Explore the full case →</a></span>
+      </div>
+      <div class="case">
+        <span class="area">Cardiometabolic care</span>
+        <span class="t">Less belly, easier on the stairs — and one forecast that missed</span>
+        <span class="q">What improved — and which forecast did the physician still need to act on?</span>
+        <span class="d">Twelve expectations recorded before the start. Body fat reached the goal, exercise capacity rose from 7.5 to 9.0 METs — and LDL-C fell slightly and remained above the forecast range. Blood pressure improved on medication, and the cycle gave itself no credit for it.</span>
+        <span class="facts"><span class="">Man, 43</span><span class="">12 weeks</span><span class="">11 of 12 forecasts within range</span><span class="ok">Cycle successful</span></span>
+        <span class="go"><a class="btn" href="cases/cardiometabolic/4-verification.html">View verification</a><a class="link" href="cases/cardiometabolic/index.html">Explore the full case →</a></span>
+      </div>
+      <div class="case">
+        <span class="area">Medical wellness</span>
+        <span class="t">Fat mass decreased. The eight-week target was missed.</span>
+        <span class="q">What does a centre learn only at the return visit?</span>
+        <span class="d">On the day of departure the numbers looked encouraging. At the week-eight return visit, seven weeks after discharge, on the same device: fat mass 1.8 kg below arrival, 1.2 kg short of the goal recorded before the stay. See the verdict, and the conversation the physician has next — without blame.</span>
+        <span class="facts"><span class="">Woman, 47</span><span class="">1 + 7 weeks</span><span class="">Week 8: 33.4 kg fat mass · goal ≤ 32.2 kg</span><span class="no">Cycle not successful</span></span>
+        <span class="go"><a class="btn" href="cases/medical-wellness/4-verification.html">View verification</a><a class="link" href="cases/medical-wellness/index.html">Explore the full case →</a></span>
+      </div>
+      <div class="case">
+        <span class="area">Performance medicine</span>
+        <span class="t">Strength after weight loss</span>
+        <span class="q">He lost 14 kg. Can he rebuild muscle and strength while keeping his waist stable?</span>
+        <span class="d">He wants to look athletic again — and if testosterone is offered, to know why and how the level is kept physiological. Two physician decisions on one page: the training cycle checked against its forecast, and the treatment reviewed on its own grounds.</span>
+        <span class="facts"><span class="">Man, 42</span><span class="">12 weeks</span><span class="">Forecast 35.0–35.8 kg muscle</span><span class="ok">Cycle successful</span></span>
+        <span class="go"><a class="btn" href="cases/strength/4-verification.html">View verification</a><a class="link" href="cases/strength/index.html">Explore the full case →</a></span>
+      </div>
+    </div>
+    <p class="note"><b>Illustrative cases · synthetic data.</b> Every case here is synthetic: the client and the values are invented to show how the documents work. Not evidence of clinical effectiveness. Prescriptions must not be copied — clinical decisions belong to the treating physician.</p>
+    <div class="actions">
+      <a class="btn" href="what-you-gain.html#doors">Get started</a>
+      <a class="link" href="what-you-gain.html">Next: What you gain →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="slogan">Trajectories™ — Forecast. Act. Verify.</span>
+    <nav class="fnav" aria-label="Site"><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="for-your-practice.html">For your practice</a><a href="for-your-clients.html">For your clients</a><a href="case-examples.html" aria-current="page">Case examples</a><a href="what-you-gain.html">What you gain</a></nav>
+    <span class="tiny">For independent physicians, clinics and medical groups. Clinical decisions remain with the licensed treating physician.</span>
+    <span class="tiny fcontact"><a href="https://wa.me/971504958978" target="_blank" rel="noopener">WhatsApp +971 50 495 8978</a> · <a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a> · <a href="https://shagov.pro/meet" target="_blank" rel="noopener">Founder: Yevgen Shagov →</a></span>
+    <span class="tiny">Trajectories L.L.C-FZ · Dubai, United Arab Emirates</span>
+    <span class="tiny">Illustrative example — the values are not from a real case.</span>
+  </div>
+</footer>
+
+<dialog id="d-menu"><div class="dlg">
+  <div class="hd"><span class="nm">Trajectories</span><button class="x" data-close aria-label="Close">×</button></div>
+  <nav class="mlist" aria-label="Pages"><a href="index.html">Home<small>01</small></a><a href="how-it-works.html">How it works<small>02</small></a><a href="for-your-practice.html">For your practice<small>03</small></a><a href="for-your-clients.html">For your clients<small>04</small></a><a href="case-examples.html" aria-current="page">Case examples<small>05</small></a><a href="what-you-gain.html">What you gain<small>06</small></a></nav>
+  <div class="mgo"><a class="btn" href="what-you-gain.html#doors">Get started</a><span class="tiny" style="text-align:left">Experience it. Verify it. Decide what comes next.</span><span class="tiny fcontact" style="text-align:left"><a href="https://wa.me/971504958978" target="_blank" rel="noopener">WhatsApp +971 50 495 8978</a> · <a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a> · <a href="https://shagov.pro/meet" target="_blank" rel="noopener">Founder: Yevgen Shagov →</a></span></div>
+</div></dialog>
+<script>
+  document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => { const d = document.getElementById(b.dataset.open); if (d && !d.open) d.showModal(); }));
+  document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
+  document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
+  document.querySelectorAll('#d-menu a').forEach(a => a.addEventListener('click', () => document.getElementById('d-menu').close()));
+</script>
+</body>
+</html>

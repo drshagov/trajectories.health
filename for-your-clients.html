@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For your clients — Trajectories</title>
+<meta name="description" content="What your clients come for, what they receive, and the five sheets they keep — under your name.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+<script>
+try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}
+addEventListener('load',function(){if(location.hash)return;window.scrollTo(0,0);requestAnimationFrame(function(){window.scrollTo(0,0);});});
+</script>
+<style>
+.kicker { text-align: center; font-family: var(--display); font-weight: 600; font-size: clamp(1rem, 3.6vw, 1.2rem); color: var(--muted); letter-spacing: -0.01em; }
+  /* 1 · choose what your clients come for */
+  .seg { display: inline-flex; border: 1px solid var(--line2); border-radius: 999px; padding: 3px; gap: 2px; }
+  .seg button { appearance: none; border: 0; background: none; font: inherit; font-weight: 600; font-size: 0.9rem; padding: 0.45rem 1rem; border-radius: 999px; color: var(--muted); cursor: pointer; }
+  .seg button.on { background: var(--ink); color: var(--bg); }
+  .goals { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; max-width: 34rem; }
+  .goals button { appearance: none; border: 1px solid var(--line2); background: var(--bg); font: inherit; font-weight: 700; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.5rem 0.75rem; border-radius: 999px; color: var(--ink); cursor: pointer; }
+  .goals button.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .demo { width: 100%; max-width: 34rem; border: 1px solid var(--line); border-radius: 18px; background: var(--bg); padding: 1.1rem 1rem 1rem; display: grid; gap: 0.7rem; }
+  .demo .gt { font-family: var(--display); font-weight: 700; font-size: 1.3rem; letter-spacing: 0.06em; text-transform: uppercase; }
+  .demo .gl { font-size: 1rem; color: var(--muted); margin-top: -0.4rem; }
+  .demo .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+  .demo .pair > div { display: grid; gap: 0.2rem; border-top: 2px solid var(--line); padding-top: 0.5rem; align-content: start; }
+  .demo .pair .m { border-top-color: var(--accent); } .demo .pair .b { border-top-color: var(--red); }
+  .demo .k { font-size: 0.64rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+  .demo .m .k { color: var(--accent); } .demo .b .k { color: var(--red); }
+  .demo .v { font-family: var(--display); font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; line-height: 1.2; }
+  .demo .saf { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 0.5rem; }
+  .demo .ex { background: var(--accent-soft); border-radius: 12px; padding: 0.6rem 0.8rem; font-size: 0.88rem; display: grid; gap: 0.15rem; }
+  .demo .ex b { font-family: var(--display); font-size: 1rem; }
+  .demo .ex .bd { color: var(--red); font-weight: 600; }
+  .demo .note { font-size: 0.74rem; color: var(--muted); }
+  /* 1 · the three wishes · Home's words */
+  .wishes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; width: 100%; max-width: 34rem; }
+  .wishes .w { border: 1px solid var(--line); border-radius: 14px; padding: 0.7rem 0.6rem; display: grid; gap: 0.15rem; text-align: center; justify-items: center; }
+  .wishes .w.on { border-color: var(--accent); background: var(--accent-soft); }
+  .wishes .n { width: 1.6rem; height: 1.6rem; border-radius: 50%; border: 2px solid var(--ink); display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 0.72rem; }
+  .wishes .w.on .n { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .wishes .t { font-family: var(--display); font-weight: 700; font-size: 0.95rem; letter-spacing: -0.01em; }
+  .wishes .w.on .t { color: var(--accent); }
+  .wishes .d { font-size: 0.68rem; color: var(--muted); line-height: 1.25; }
+  .link1 { display: grid; justify-items: center; gap: 0.3rem; margin-top: -0.4rem; }
+  .link1 .bar { width: 2px; height: 1.4rem; background: var(--accent); display: block; }
+  .link1 .lbl { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+  /* 2 · three questions · five sheets */
+  .qa { display: grid; gap: 0.6rem; width: 100%; max-width: 34rem; }
+  .qa .q { display: flex; align-items: baseline; gap: 0.6rem; padding-top: 0.6rem; }
+  .qa .qn { font-family: var(--display); font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em; }
+  .next { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "n s" "d s"; gap: 0.2rem 0.8rem; align-items: center; margin-top: 0.4rem; padding: 1rem 1rem 1.05rem; border-radius: 16px; background: var(--accent-soft); border: 1.5px solid var(--accent); }
+  .next .qn { grid-area: n; color: var(--accent); }
+  .next .qd { grid-area: d; font-size: 0.95rem; color: var(--ink); }
+  .next .qd b { font-weight: 700; }
+  .next svg { grid-area: s; width: 2.2rem; height: 2.2rem; color: var(--accent); }
+  .thread { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 0.25rem 0.5rem; font-size: 0.86rem; color: var(--muted); max-width: 34rem; }
+  .thread span { width: 100%; text-align: center; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+  .thread b { font-family: var(--display); font-size: 1.05rem; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .thread b.ok { color: var(--accent); }
+  .thread i { font-style: normal; }
+  .qa .qd { font-size: 0.95rem; color: var(--ink); }
+  .sheets { display: grid; gap: 0.6rem; }
+  .sheets.three, .sheets.single { grid-template-columns: minmax(0, 1fr); }
+  .sheets button { appearance: none; text-align: left; font: inherit; color: var(--ink); border: 1px solid var(--line); border-radius: 14px; background: var(--bg); padding: 0.6rem; display: grid; grid-template-columns: 10.5rem 1fr; gap: 0.8rem; align-items: center; cursor: pointer; }
+  @media (min-width: 560px) { .sheets.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } .sheets.three button { grid-template-columns: 1fr; } }
+  .sheets .ver { border-color: var(--accent); }
+  .sheets .cap { font-size: 0.92rem; color: var(--muted); line-height: 1.35; }
+  .sheets .cap b { color: var(--ink); font-weight: 600; }
+  .sheets .th { display: grid; align-content: start; gap: 0.3rem; background: var(--bg2); border: 1px solid var(--line); border-radius: 10px; padding: 0.6rem 0.65rem 0.55rem; min-height: 8.2rem; box-shadow: 0 1px 0 var(--line2); }
+  .sheets .tb { font-size: 0.58rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--bg); background: var(--ink); border-radius: 4px; padding: 0.18rem 0.3rem; display: inline-block; width: max-content; max-width: 100%; }
+  .sheets .tb.ok { background: var(--accent); color: var(--accent-ink); }
+  .sheets .tl { font-size: 0.74rem; color: var(--muted); line-height: 1.25; display: flex; align-items: center; justify-content: flex-start; text-align: left; gap: 0.3rem; font-variant-numeric: tabular-nums; }
+  .sheets .tl > * { flex: 0 0 auto; }
+  .sheets .tl b { color: var(--ink); font-weight: 600; }
+  .sheets .tl.one { display: block; white-space: nowrap; } .sheets .tl.one b { margin: 0 0.1rem; }
+  .sheets .tl.big { font-family: var(--display); font-weight: 700; font-size: 1.02rem; color: var(--ink); display: block; }
+  .sheets .tl.big small { display: block; font-family: var(--body); font-weight: 400; font-size: 0.66rem; color: var(--muted); }
+  .sheets .tl.red { color: var(--red); font-weight: 600; } .sheets .tl.ok { color: var(--accent); }
+  .sheets .tl i { width: 7px; height: 7px; border-radius: 50%; display: inline-block; flex: 0 0 auto; }
+  .sheets .tl i.y { background: #D9B35A; } .sheets .tl i.g { background: var(--accent); } .sheets .tl i.n { border: 1px solid var(--line2); }
+  .sheets .tc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.2rem; font-size: 0.56rem; color: var(--muted); line-height: 1.3; }
+  .sheets .tc .todo { color: var(--accent); }
+  .sheets .tw { display: grid; grid-template-columns: repeat(8, 1fr); gap: 2px; }
+  .sheets .tw i { height: 16px; border-radius: 3px; background: var(--line); display: block; }
+  .sheets .tw i.c { background: var(--accent-soft); } .sheets .tw i.v { background: var(--accent); }
+  .sheets .tf { font-size: 0.56rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 0.25rem; margin-top: auto; }
+
+  /* desktop — a fuller frame; prose stays at a readable measure */
+  @media (min-width: 1000px) {
+    .wrap { max-width: 58rem; }
+    .fig, .pair, .steps, .who, .layers, .gains, .doors, .faq, .goals,
+    .demo, .wishes, .qa, .thread, .mom, .buy, .gal, .one { max-width: 50rem; }
+    .cat, .kicker { max-width: 46rem; }
+    .sub { max-width: 42rem; }
+    .def, .cap { max-width: 42rem; }
+    .path { max-width: 40rem; }
+    form { max-width: 34rem; }
+  }
+  @media (min-width: 1440px) {
+    .wrap { max-width: 66rem; }
+    .fig, .pair, .steps, .who, .layers, .gains, .doors, .faq, .goals,
+    .demo, .wishes, .qa, .thread, .mom, .buy, .gal, .one { max-width: 58rem; }
+    .sub { max-width: 44rem; }
+    .def, .cap { max-width: 46rem; }
+  }
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect width='22' height='22' rx='6' fill='%230F7A5A'/%3E%3Cpath d='M4.5 16 C 8 15.5, 9 9.5, 13.5 8' stroke='white' stroke-width='2.2' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='16.5' cy='5.5' r='1.9' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M23 69 C40 69 45 45 61 37" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/><circle cx="74" cy="32" r="6.375" fill="#fff"/></svg></span>Trajectories</a>
+    <nav class="nav" aria-label="Pages"><a href="how-it-works.html">How it works</a><a href="for-your-practice.html">For your practice</a><a href="for-your-clients.html" aria-current="page">For your clients</a><a href="case-examples.html">Case examples</a><a href="what-you-gain.html">What you gain</a></nav>
+    <div class="right">
+      <a class="pill" href="what-you-gain.html#doors">Get started →</a>
+      <button class="menu" data-open="d-menu" aria-label="Menu"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M2 8h12M2 12h12"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- 1 · different goals, one way to verify -->
+<section class="scene">
+  <div class="wrap">
+    <div class="eyebrow">For your clients</div>
+    <h1 style="font-size:clamp(2.3rem, 8.6vw, 4rem)">What your clients come for.</h1>
+    <div class="wishes">
+      <div class="w on"><span class="n">1</span><span class="t">Better now</span><span class="d">measurable in 8 weeks</span></div>
+      <div class="w"><span class="n">2</span><span class="t">Fewer diseases</span><span class="d">takes years to see</span></div>
+      <div class="w"><span class="n">3</span><span class="t">A longer life</span><span class="d">takes years to see</span></div>
+    </div>
+    <div class="link1"><span class="bar"></span><span class="lbl">Better now — in their words</span></div>
+    <div class="seg" role="tablist"><button class="on" data-sex="men">Men</button><button data-sex="women">Women</button></div>
+    <div class="goals" id="goals"></div>
+    <div class="demo" id="demo"></div>
+    <div class="actions">
+      <a class="btn" href="what-you-gain.html#doors">Get started</a>
+      <a class="link" href="#hold">What your client holds →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · three questions · five sheets · one result -->
+<section class="scene alt" id="hold">
+  <div class="wrap">
+    <div class="eyebrow">What your client receives</div>
+    <h2>Three questions. Five sheets. One result.</h2>
+    <p class="thread"><span>One client · one goal · eight weeks</span><b>30.0 %</b><i>→ forecast</i><b>26–28 %</b><i>→ actual</i><b class="ok">27.1 % · successful</b></p>
+
+    <div class="qa">
+      <div class="q"><span class="qn">How am I doing?</span></div>
+      <div class="sheets single">
+        <button data-open="d-dyn1"><span class="th"><span class="tb">Dynamics</span><span class="tl"><i class="y"></i>Body fat <b>30.0 %</b></span><span class="tl"><i class="g"></i>Muscle <b>38.0 kg</b></span><span class="tl"><i class="n"></i>HbA1c <b>missing</b></span><span class="tf">Issued by your physician</span></span><span class="cap"><b>Dynamics</b> — the whole history, through the lens of one goal. Not a giant table.</span></button>
+      </div>
+
+      <div class="q"><span class="qn">What should I do?</span></div>
+      <div class="sheets three">
+        <button data-open="d-ap"><span class="th"><span class="tb">Assessment Plan</span><span class="tc"><span>Needed<br>· body comp<br>· HbA1c</span><span>Have<br>✓ glucose<br>✓ lipids</span><span class="todo">To do<br>☐ body comp<br>☐ HbA1c</span></span><span class="tf">Issued by your physician</span></span><span class="cap"><b>Assessment Plan</b> — only what this goal needs.</span></button>
+        <button data-open="d-plan"><span class="th"><span class="tb">Action Plan</span><span class="tl big">30 → 26–28 %<small>by 10 Oct</small></span><span class="tl red">keep muscle ≥ 37.0 kg</span><span class="tl">options A · <b>B</b> · C</span><span class="tf">Issued by your physician</span></span><span class="cap"><b>Action Plan</b> — options compared, one plan, the expectation written down.</span></button>
+        <button data-open="d-cal"><span class="th"><span class="tb">Cycle Calendar</span><span class="tw"><i></i><i class="c"></i><i></i><i class="c"></i><i></i><i></i><i class="c"></i><i class="v"></i></span><span class="tl">8 weeks · one line a week</span><span class="tf">Issued by your physician</span></span><span class="cap"><b>Cycle Calendar</b> — eight weeks, one line a week, three check-ins.</span></button>
+      </div>
+
+      <div class="q"><span class="qn">Did it work?</span></div>
+      <div class="sheets single">
+        <button class="ver" data-open="d-ver"><span class="th"><span class="tb ok">Verification</span><span class="tl ok big">Cycle successful.</span><span class="tl one">fat <b>27.1 %</b> · within</span><span class="tl one">muscle <b>38.1 kg</b> · kept</span><span class="tl one">safety · <b>passed</b></span><span class="tf">Issued by your physician</span></span><span class="cap"><b>Verification</b> — what was expected, what happened, safety confirmed. Not “it seems better”.</span></button>
+      </div>
+
+      <div class="next"><span class="qn">What next?</span><span class="qd"><b>The same path, a new goal</b> — starting from what was proven. When the goals are done, the main one: <b>keep the results</b>.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    </div>
+    <p class="by" style="text-align:center;font-size:0.9rem;color:var(--muted)">One goal per cycle. One action at a time. An honest answer at the end.</p>
+  </div>
+</section>
+
+
+<!-- close -->
+<section class="scene alt" id="close">
+  <div class="wrap">
+    <p class="def">Something your clients understand. Something they can verify. Something they keep — from you.</p>
+    <div class="actions">
+      <a class="btn" href="what-you-gain.html#doors">Get started</a>
+      <a class="link" href="case-examples.html">Next: Case examples →</a>
+    </div>
+    <div class="proof"><span>Physician-built</span><span>Forecast recorded in advance</span><span>Client-ready documents, under your name</span></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="slogan">Trajectories™ — Forecast. Act. Verify.</span>
+    <nav class="fnav" aria-label="Site"><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="for-your-practice.html">For your practice</a><a href="for-your-clients.html" aria-current="page">For your clients</a><a href="case-examples.html">Case examples</a><a href="what-you-gain.html">What you gain</a></nav>
+    <span class="tiny">For independent physicians, clinics and medical groups. Clinical decisions remain with the licensed treating physician.</span>
+    <span class="tiny fcontact"><a href="https://wa.me/971504958978" target="_blank" rel="noopener">WhatsApp +971 50 495 8978</a> · <a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a> · <a href="https://shagov.pro/meet" target="_blank" rel="noopener">Founder: Yevgen Shagov →</a></span>
+    <span class="tiny">Trajectories L.L.C-FZ · Dubai, United Arab Emirates</span>
+    <span class="tiny">Illustrative example — the values are not from a real case. Measurements and boundaries are set individually, never by category.</span>
+  </div>
+</footer>
+
+<dialog id="d-menu"><div class="dlg">
+  <div class="hd"><span class="nm">Trajectories</span><button class="x" data-close aria-label="Close">×</button></div>
+  <nav class="mlist" aria-label="Pages"><a href="index.html">Home<small>01</small></a><a href="how-it-works.html">How it works<small>02</small></a><a href="for-your-practice.html">For your practice<small>03</small></a><a href="for-your-clients.html" aria-current="page">For your clients<small>04</small></a><a href="case-examples.html">Case examples<small>05</small></a><a href="what-you-gain.html">What you gain<small>06</small></a></nav>
+  <div class="mgo"><a class="btn" href="what-you-gain.html#doors">Get started</a><span class="tiny" style="text-align:left">Experience it. Verify it. Decide what comes next.</span><span class="tiny fcontact" style="text-align:left"><a href="https://wa.me/971504958978" target="_blank" rel="noopener">WhatsApp +971 50 495 8978</a> · <a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a> · <a href="https://shagov.pro/meet" target="_blank" rel="noopener">Founder: Yevgen Shagov →</a></span></div>
+</div></dialog>
+<dialog id="d-dyn1"><div class="dlg">
+  <div class="hd"><span class="nm">Sample · Dynamics · initial</span><button class="x" data-close aria-label="Close">×</button></div>
+  <div class="page">
+    <div class="ph"><b>Dynamics</b><span>initial · from existing records · illustrative</span></div>
+    <div class="rows">
+      <div><span>Body fat, %</span><b>30.2</b><span class="z y"></span></div>
+      <div><span>Muscle mass, kg</span><b>38.0</b><span class="z g"></span></div>
+      <div><span>Waist, cm</span><b>98</b><span class="z y"></span></div>
+      <div><span>Fasting glucose, mmol/L</span><b>5.9</b><span class="z y"></span></div>
+      <div><span>HbA1c, %</span><b>no data</b><span class="z n"></span></div>
+    </div>
+    <div class="see"><b>What we see.</b> Body fat and waist above the target zone; muscle in a good place, worth protecting. Glucose at the upper edge; HbA1c missing — goes on the assessment list.</div>
+    <div class="sig">Prepared by Trajectories · Reviewed by your physician</div>
+  </div>
+<div class="dlinks"><a class="dl" href="cases/fat-loss/1-dynamics-initial.html">Open the full document ↗</a></div>
+</div></dialog>
+
+<dialog id="d-ap"><div class="dlg">
+  <div class="hd"><span class="nm">Sample · Assessment Plan</span><button class="x" data-close aria-label="Close">×</button></div>
+  <div class="page">
+    <div class="ph"><b>Assessment Plan</b><span>fat loss · illustrative</span></div>
+    <div class="cols">
+      <div><div class="h">Needed</div><ul><li>Body composition</li><li>HbA1c</li><li>Safety panel</li><li>Lipids</li></ul></div>
+      <div class="have"><div class="h">Already have</div><ul><li>Lipids</li><li>Glucose</li></ul></div>
+      <div class="todo"><div class="h">To do</div><ul><li>Body composition</li><li>HbA1c</li><li>Safety panel</li></ul></div>
+    </div>
+    <div class="see">Do only what is marked “to do”. Each item is there because it proves the result, changes the plan or clears the start.</div>
+    <div class="sig">Prepared by Trajectories · Approved and issued by your physician</div>
+  </div>
+<div class="dlinks"><a class="dl" href="cases/fat-loss/2-assessment-plan.html">Open the full document ↗</a></div>
+</div></dialog>
+
+<dialog id="d-dyn2"><div class="dlg">
+  <div class="hd"><span class="nm">Sample · Dynamics · updated</span><button class="x" data-close aria-label="Close">×</button></div>
+  <div class="page">
+    <div class="ph"><b>Dynamics</b><span>updated · starting point 12 Aug · illustrative</span></div>
+    <div class="rows two">
+      <div class="rh"><span></span><span class="cap2">was</span><span class="cap2">now</span><span></span></div>
+      <div><span>Body fat, %</span><span class="old">30.2</span><b>30.0</b><span class="z y"></span></div>
+      <div><span>Muscle mass, kg</span><span class="old">38.0</span><b>38.0</b><span class="z g"></span></div>
+      <div><span>Waist, cm</span><span class="old">98</span><b>97</b><span class="z y"></span></div>
+      <div><span>HbA1c, %</span><span class="old">—</span><b>5.6</b><span class="z g"></span></div>
+      <div><span>Safety panel</span><span class="old">—</span><b>clear</b><span class="z g"></span></div>
+    </div>
+    <div class="see"><b>What we see.</b> The picture is complete and the start is clear. Fat loss with muscle protected is the right goal for this cycle.</div>
+    <div class="sig">Prepared by Trajectories · Presented by your physician</div>
+  </div>
+<div class="dlinks"><a class="dl" href="cases/fat-loss/3-dynamics-baseline.html">Open the full document ↗</a></div>
+</div></dialog>
+
+<dialog id="d-plan"><div class="dlg">
+  <div class="hd"><span class="nm">Sample · Action Plan</span><button class="x" data-close aria-label="Close">×</button></div>
+  <div class="page">
+    <div class="ph"><b>Action Plan</b><span>cycle 01 · fat loss · illustrative</span></div>
+    <div class="req">Client request: <q>lose fat without losing muscle</q></div>
+    <div class="exp">
+      <span class="k">Forecast · recorded 12 Aug, before the first action</span>
+      <b>Body fat 30 → 26–28 % by 10 Oct</b>
+      <span class="g8">Counts as reached · 28.0 % or lower</span>
+      <span class="bd">Must keep · muscle mass ≥ 37.0 kg</span>
+      <span class="bd">Must stay safe · agreed markers within limits</span>
+    </div>
+    <div class="opts">
+      <div class="h">Options compared with the client</div>
+      <div><span class="k">A</span><span>Lifestyle alone — expected −1 to −2 pp · lowest cost, slowest</span></div>
+      <div class="on"><span class="k">B</span><span>Lifestyle + medication — expected −2 to −4 pp · chosen · monitored</span></div>
+      <div><span class="k">C</span><span>Two cycles — if the target is beyond one · recorded as such</span></div>
+    </div>
+    <ol class="acts"><li>Protein target and meal structure</li><li>Resistance training 3 × week</li><li>Sleep window</li><li>Medication — the physician's decision, if any</li></ol>
+    <div class="see">One forecast, never rewritten: what we expect, what counts as reached, what must be kept, what must stay safe.</div>
+    <div class="sig">Drafted by Trajectories · Every decision the physician's · Approved and presented by your physician</div>
+  </div>
+<div class="dlinks"><a class="dl" href="cases/fat-loss/4-action-plan.html">Open the full document ↗</a></div>
+</div></dialog>
+
+<dialog id="d-cal"><div class="dlg">
+  <div class="hd"><span class="nm">Sample · Cycle Calendar</span><button class="x" data-close aria-label="Close">×</button></div>
+  <div class="page">
+    <div class="ph"><b>Cycle Calendar</b><span>cycle 01 · 12 Aug – 10 Oct · illustrative</span></div>
+    <div class="cal"><span class="w">wk 1</span><span class="c">wk 2</span><span class="w">wk 3</span><span class="c">wk 4</span><span class="w">wk 5</span><span class="w">wk 6</span><span class="c">wk 7</span><span class="v">wk 8</span></div>
+    <div class="see">Every week: one line from the client — done, partly, not. Support contacts at weeks 2, 4 and 7 — how is it going, what is in the way. Re-measurement at week 8: same device, same conditions. Actions may change along the way; the recorded expectation does not.</div>
+    <div class="sig">Issued by your physician</div>
+  </div>
+<div class="dlinks"><a class="dl" href="cases/fat-loss/5-cycle-calendar.html">Open the full document ↗</a></div>
+</div></dialog>
+
+<dialog id="d-ver"><div class="dlg">
+  <div class="hd"><span class="nm">Sample · Verification</span><button class="x" data-close aria-label="Close">×</button></div>
+  <div class="page">
+    <div class="ph"><b>Verification</b><span>fat loss · week 8 · 10 Oct · illustrative</span></div>
+    <div class="verdict"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7.5 12.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cycle successful.</span></div>
+    <div class="vsub">Against the forecast of 12 Aug: reached · boundaries held · required safety checks passed.</div>
+    <div class="lines">
+      <div><span class="l">Body fat</span><b>27.1 %</b><span class="m">from 30.0 · expected 26–28 · reached at ≤ 28.0</span><span class="st ok">within forecast</span></div>
+      <div><span class="l">Muscle</span><b>38.1 kg</b><span class="m">from 38.0 · <span class="bd">must keep ≥ 37.0</span></span><span class="st ok">kept</span></div>
+      <div><span class="l">Clinical safety</span><b>reviewed</b><span class="m">relevant markers, separately</span><span class="st">no flagged concerns</span></div>
+    </div>
+    <div class="see"><b>Next:</b> the physician's decision — next goal, keep the result, or pause.</div>
+    <div class="sig">Prepared by Trajectories · Confirmed and presented by your physician</div>
+  </div>
+<div class="dlinks"><a class="dl" href="cases/fat-loss/6-verification.html">Open the full document ↗</a></div>
+</div></dialog>
+<script>
+  // [goal, client line, what we measure, what we must keep, safety by the route, full example?]
+  const G = {
+    men: [
+      ['FAT LOSS', 'Less fat. Muscle kept.', 'Body fat, %', 'Muscle mass, kg', 'Kidney, liver, blood count — and the route’s own checks', true],
+      ['MUSCLE & STRENGTH', 'More muscle. More strength. Better shape.', 'Muscle mass, kg — and a strength test', 'Body fat — not up', 'Liver, blood count, blood pressure — by the route chosen', false],
+      ['ENERGY & FOCUS', 'More energy. A clearer head. No afternoon dip.', 'An agreed energy scale — with the relevant functional or clinical markers', 'Sleep — not worse', 'By the cause treated — set at the plan', false, 'The cause behind it is looked for at assessment and sets the route.'],
+      ['SEXUAL PERFORMANCE', 'Desire, erection, performance.', 'A validated sexual-function scale', 'Your own hormone production and fertility — when hormones are part of the route', 'Blood count and PSA on hormones · blood pressure on blood-flow drugs', false, 'The cause — hormonal, vascular, metabolic, stress or sleep — is found at assessment and sets the route.'],
+      ['KEEP RESULTS', 'Keep what you have already achieved.', 'The marker of the last result — stays in its corridor', 'The price of keeping — dose not up, load not up', 'The same checks as the cycle being kept', false],
+    ],
+    women: [
+      ['FAT LOSS', 'Less fat. Muscle kept.', 'Body fat, %', 'Muscle mass, kg', 'Kidney, liver, blood count — and the route’s own checks', true],
+      ['STRENGTH & SHAPE', 'More muscle. More strength. Better shape.', 'Muscle mass, kg — and a strength test', 'Body fat — not up', 'Liver, blood count, blood pressure — by the route chosen', false],
+      ['ENERGY & FOCUS', 'More energy. A clearer head.', 'An agreed energy scale — with the relevant functional or clinical markers', 'Sleep — not worse', 'By the cause treated — set at the plan', false, 'The cause behind it is looked for at assessment and sets the route.'],
+      ['CYCLE & MENOPAUSE', 'Feeling better through cycle changes, perimenopause and menopause.', 'A symptom scale — or hot flushes per day', 'Sleep — not worse', 'By the route — hormonal therapy carries its own checks', false],
+      ['KEEP RESULTS', 'Keep what you have already achieved.', 'The marker of the last result — stays in its corridor', 'The price of keeping — dose not up, load not up', 'The same checks as the cycle being kept', false],
+    ]
+  };
+  let sex = 'men', gi = 0;
+  const goals = document.getElementById('goals'), demo = document.getElementById('demo');
+  function render() {
+    goals.innerHTML = G[sex].map((g, i) => `<button class="${i === gi ? 'on' : ''}" data-i="${i}">${g[0]}</button>`).join('');
+    goals.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { gi = +b.dataset.i; render(); }));
+    const [t, l, m, b, saf, full, fork] = G[sex][gi];
+    demo.innerHTML = `
+      <div class="gt">${t}</div><div class="gl">${l}</div>
+      <div class="pair">
+        <div class="m"><span class="k">What we measure</span><span class="v">${m}</span></div>
+        <div class="b"><span class="k">What we must keep</span><span class="v">${b}</span></div>
+      </div>
+      ${fork ? `<div class="note" style="font-size:0.86rem;color:var(--ink)">${fork}</div>` : ''}
+      ${full ? `<div class="ex"><span class="k" style="color:var(--accent)">Example forecast · recorded before the cycle</span><b>Body fat 30 → 26–28 % by week 8</b><span class="bd">Muscle mass kept at 37.0 kg or more</span></div>` : `<div class="ex"><span class="k" style="color:var(--accent)">Before the cycle begins</span><b>An expected range, a date, a boundary — recorded.</b></div>`}
+      <div class="saf"><b>Safety</b> — ${saf}. Checked every cycle, separately from the goal.</div>
+      <div class="note">${full ? 'Illustrative values.' : 'Worked example coming with verified cases. Measurements and boundaries are set individually.'}</div>`;
+  }
+  document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => { sex = b.dataset.sex; gi = 0; document.querySelectorAll('.seg button').forEach(x => x.classList.toggle('on', x === b)); render(); }));
+  render();
+</script>
+<script>
+  document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => { const d = document.getElementById(b.dataset.open); if (d && !d.open) d.showModal(); }));
+  document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
+  document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
+  document.querySelectorAll('#d-menu a').forEach(a => a.addEventListener('click', () => document.getElementById('d-menu').close()));
+</script>
+</body>
+</html>

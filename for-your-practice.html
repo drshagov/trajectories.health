@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For your practice — Trajectories</title>
+<meta name="description" content="You lead the medicine. We do the groundwork. What changes in your practice, and what you need to start.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+<script>
+try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}
+addEventListener('load',function(){if(location.hash)return;window.scrollTo(0,0);requestAnimationFrame(function(){window.scrollTo(0,0);});});
+</script>
+<style>
+.kicker { text-align: center; font-family: var(--display); font-weight: 600; font-size: clamp(1rem, 3.6vw, 1.2rem); color: var(--muted); letter-spacing: -0.01em; }
+  .line { text-align: center; font-family: var(--display); font-weight: 700; font-size: clamp(1.15rem, 4.2vw, 1.5rem); letter-spacing: -0.02em; }
+  .by { text-align: center; font-size: 0.86rem; color: var(--muted); }
+  /* 1 · one contrast */
+  .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; width: 100%; max-width: 34rem; align-items: start; }
+  .pane { border-radius: 18px; padding: 1rem 0.9rem 1.1rem; display: grid; gap: 0.6rem; align-content: start; }
+  .pane .h { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+  .pane.without { background: var(--bg2); border: 1px solid var(--line); color: var(--muted); }
+  .pane.without .g { display: grid; gap: 0.35rem; font-size: 0.95rem; }
+  .pane.without .g span { padding: 0.45rem 0.6rem; border: 1px solid var(--line2); border-radius: 10px; background: var(--bg); display: grid; gap: 0.1rem; }
+  .pane.without .g b { font-weight: 600; color: var(--ink); font-size: 0.9rem; }
+  .pane.without .g small { font-size: 0.74rem; color: var(--muted); line-height: 1.3; }
+  .pane .foot { font-size: 0.82rem; color: var(--muted); padding-top: 0.2rem; }
+  .pane.with { background: var(--bg); border: 1.5px solid var(--accent); color: var(--ink); }
+  .pane.with .h { color: var(--accent); }
+  .four { display: grid; gap: 0.25rem; font-family: var(--display); font-weight: 700; font-size: clamp(1.2rem, 4.6vw, 1.6rem); letter-spacing: -0.02em; line-height: 1.15; }
+  .four .we { color: var(--accent); }
+  /* 2 · two surfaces, rows aligned */
+  .shift { display: grid; grid-template-columns: 1fr 1.08fr; column-gap: 0.6rem; width: 100%; max-width: 34rem; }
+  .shift .cell { padding: 0.7rem 0.85rem; font-size: 0.92rem; line-height: 1.3; display: flex; align-items: center; border-bottom: 1px solid var(--line); }
+  .shift .cell.l { background: var(--bg2); color: var(--muted); border-left: 1px solid var(--line); border-right: 1px solid var(--line); }
+  .shift .cell.r { background: var(--accent-soft); color: var(--ink); font-weight: 600; border-bottom-color: color-mix(in srgb, var(--accent) 18%, transparent); }
+  .shift .cell.head { display: grid; align-content: start; gap: 0.1rem; padding-top: 0.9rem; border-radius: 16px 16px 0 0; border-top: 1px solid var(--line); }
+  .shift .cell.r.head { border-top-color: var(--accent-soft); }
+  .shift .cell.last { border-radius: 0 0 16px 16px; border-bottom: 1px solid var(--line); padding-bottom: 0.9rem; }
+  .shift .cell.r.last { border-bottom-color: var(--accent-soft); }
+  .shift .h { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); }
+  .shift .r .h { color: var(--accent); }
+  .shift .s { font-size: 0.78rem; font-weight: 400; color: var(--muted); }
+  .shift .cell.key { color: var(--accent); }
+  /* 3 · start with what you have */
+  .start { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; width: 100%; max-width: 34rem; align-items: start; }
+  .start > div { border-radius: 16px; padding: 0.9rem 0.9rem 1rem; display: grid; gap: 0.5rem; }
+  .start .no { border: 1px solid var(--line2); background: var(--bg2); color: var(--ink); }
+  .start .yes { border: 1.5px solid var(--accent); background: var(--bg); }
+  .start .h { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+  .start .yes .h { color: var(--accent); }
+  .start ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.45rem; font-size: 0.95rem; line-height: 1.3; }
+  .start li { padding-left: 1.3rem; position: relative; }
+  .start .no li::before { content: "—"; position: absolute; left: 0; font-weight: 700; }
+  .start .yes li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+  /* 4 · after verification */
+  .paths { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; width: 100%; max-width: 34rem; align-items: start; }
+  .paths > div { border-radius: 16px; padding: 0.9rem 0.9rem 1rem; display: grid; gap: 0.4rem; align-content: start; background: var(--bg); border: 1px solid var(--line); }
+  .paths .ok { border-color: var(--accent); } .paths .no { border-color: var(--red); }
+  .paths .k { font-size: 0.64rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+  .paths .ok .k { color: var(--accent); } .paths .no .k { color: var(--red); }
+  .paths .h { font-family: var(--display); font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em; }
+  .paths .ok .h { color: var(--accent); } .paths .no .h { color: var(--red); }
+  .paths p { font-size: 0.92rem; color: var(--ink); line-height: 1.35; }
+  .paths ul.two { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.3rem; font-size: 0.86rem; color: var(--muted); line-height: 1.35; }
+  .paths ul.two li { padding-left: 0.9rem; position: relative; }
+  .paths ul.two li::before { content: "\2014"; position: absolute; left: 0; }
+  .paths .no ul.two li::before { color: var(--red); } .paths .ok ul.two li::before { color: var(--accent); }
+  .paths ul.two b { color: var(--ink); font-weight: 600; }
+  .paths .foot { font-weight: 600; font-size: 0.9rem; border-top: 1px solid var(--line); padding-top: 0.5rem; }
+  .paths .ok .foot { color: var(--accent); border-top-color: var(--accent-soft); }
+  .paths .no .foot { color: var(--red); border-top-color: var(--red-zone); }
+
+  /* 5 · chain */
+  .chain { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.45rem; font-family: var(--display); font-weight: 600; font-size: clamp(0.95rem, 3.4vw, 1.1rem); }
+  .chain span { padding: 0.45rem 0.8rem; border: 1px solid var(--line2); border-radius: 999px; background: var(--bg); }
+  .chain span.em { border-color: var(--accent); color: var(--accent); }
+  .chain i { font-style: normal; color: var(--muted); }
+
+  /* desktop — a fuller frame; prose stays at a readable measure */
+  @media (min-width: 1000px) {
+    .wrap { max-width: 58rem; }
+    .fig, .pair, .steps, .who, .layers, .gains, .doors, .faq, .goals,
+    .demo, .wishes, .qa, .thread, .mom, .buy, .gal, .one { max-width: 50rem; }
+    .cat, .kicker { max-width: 46rem; }
+    .sub { max-width: 42rem; }
+    .def, .cap { max-width: 42rem; }
+    .path { max-width: 40rem; }
+    form { max-width: 34rem; }
+  }
+  @media (min-width: 1440px) {
+    .wrap { max-width: 66rem; }
+    .fig, .pair, .steps, .who, .layers, .gains, .doors, .faq, .goals,
+    .demo, .wishes, .qa, .thread, .mom, .buy, .gal, .one { max-width: 58rem; }
+    .sub { max-width: 44rem; }
+    .def, .cap { max-width: 46rem; }
+  }
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect width='22' height='22' rx='6' fill='%230F7A5A'/%3E%3Cpath d='M4.5 16 C 8 15.5, 9 9.5, 13.5 8' stroke='white' stroke-width='2.2' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='16.5' cy='5.5' r='1.9' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M23 69 C40 69 45 45 61 37" fill="none" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/><circle cx="74" cy="32" r="6.375" fill="#fff"/></svg></span>Trajectories</a>
+    <nav class="nav" aria-label="Pages"><a href="how-it-works.html">How it works</a><a href="for-your-practice.html" aria-current="page">For your practice</a><a href="for-your-clients.html">For your clients</a><a href="case-examples.html">Case examples</a><a href="what-you-gain.html">What you gain</a></nav>
+    <div class="right">
+      <a class="pill" href="what-you-gain.html#doors">Get started →</a>
+      <button class="menu" data-open="d-menu" aria-label="Menu"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M2 8h12M2 12h12"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- 1 · promise -->
+<section class="scene">
+  <div class="wrap">
+    <div class="eyebrow">For your practice</div>
+    <h1 style="font-size:clamp(2.3rem, 8.6vw, 4rem)">You lead the medicine. We do the groundwork.</h1>
+    <div class="vs">
+      <div class="pane without">
+        <div class="h">Without Trajectories</div>
+        <div class="g"><span><b>Records &amp; tests</b><small>gather · reconcile · choose what to add</small></span><span><b>Plans &amp; forecasts</b><small>estimate · write · set the expectation</small></span><span><b>Follow-ups &amp; reports</b><small>track · chase results · compare before and after</small></span></div>
+        <div class="foot">You coordinate it all.</div>
+      </div>
+      <div class="pane with">
+        <div class="h">With Trajectories</div>
+        <div class="four"><span class="we">We prepare.</span><span>You review.</span><span>You decide.</span><span>You lead.</span></div>
+        <div class="foot">Your practice stays yours.</div>
+      </div>
+    </div>
+    <p class="line">Less admin. More attention to your clients.</p>
+    <div class="actions">
+      <a class="btn" href="what-you-gain.html#doors">Get started</a>
+      <a class="link" href="#easier">Why it gets easier →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · proof -->
+<section class="scene alt" id="easier">
+  <div class="wrap">
+    <div class="eyebrow">Why it gets easier</div>
+    <h2>Less paperwork.<br>More room for clinical judgment.</h2>
+    <div class="shift">
+      <div class="cell l head"><div class="h">Without Trajectories</div><div class="s">Work you handle yourself</div></div><div class="cell r head"><div class="h">With Trajectories</div><div class="s">We prepare it for you</div></div>
+      <div class="cell l">Gather and organise records</div><div class="cell r">Dynamics — ready to review</div>
+      <div class="cell l">Choose what to investigate</div><div class="cell r">Targeted Assessment Plan</div>
+      <div class="cell l">Reconcile the new results</div><div class="cell r">Dynamics — updated</div>
+      <div class="cell l">Estimate realistic results and fitting methods</div><div class="cell r">Evidence-informed Forecast, for your approval</div>
+      <div class="cell l">Write what the client will read</div><div class="cell r">Action Plan and Cycle Calendar, under your name</div>
+      <div class="cell l last">Compare before and after — the step usually skipped</div><div class="cell r last key">Verification with a clear verdict</div>
+    </div>
+    <p class="by">Prepared by Trajectories. Reviewed and approved by you.</p>
+    <div class="actions">
+      <a class="btn" href="what-you-gain.html#doors">Get started</a>
+      <a class="link" href="#ready">What you need to start →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · ease of start -->
+<section class="scene" id="ready">
+  <div class="wrap">
+    <div class="eyebrow">Ready to use</div>
+    <h2>Start with what you already have.</h2>
+    <div class="start">
+      <div class="no">
+        <div class="h">No need for</div>
+        <ul><li>New software</li><li>New staff</li><li>New clinic protocols</li></ul>
+      </div>
+      <div class="yes">
+        <div class="h">To begin</div>
+        <ul><li>One client</li><li>Existing records</li><li>Access to relevant tests</li><li>Your clinical judgment</li></ul>
+      </div>
+    </div>
+    <p class="by">For a clinic or a network: start with one physician. Expand after the first verified cycle.</p>
+    <div class="actions">
+      <a class="btn" href="what-you-gain.html#doors">Get started</a>
+      <a class="link" href="#after">What every result gives you →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · the value of verification -->
+<section class="scene alt" id="after">
+  <div class="wrap">
+    <div class="eyebrow">After the verification</div>
+    <h2>An unexamined failure repeats.<br>A verified one teaches.</h2>
+    <div class="paths">
+      <div class="no">
+        <div class="k">Not successful</div>
+        <div class="h">Learn why.</div>
+        <p>What explains the gap? We review what was done, the assumptions behind the forecast, and the quality of the measurements.</p>
+        <ul class="two"><li><b>Plan not followed</b> — fix the actions.</li><li><b>Forecast wrong</b> — fix the expectation.</li></ul>
+        <p class="foot">Adjust the next plan.</p>
+      </div>
+      <div class="ok">
+        <div class="k">Successful</div>
+        <div class="h">Build on it.</div>
+        <p>What likely helped? What can be kept? The sheet shows that too.</p>
+        <ul class="two"><li><b>What worked</b> — becomes the client's routine.</li><li><b>Next goal</b> — from a verified starting point.</li></ul>
+        <p class="foot">Keep what works.</p>
+      </div>
+    </div>
+    <p class="by">Without verification, mistakes can repeat. With verification, every result informs the next decision.</p>
+    <div class="actions">
+      <a class="link" href="#outcomes">From one client to the whole clinic →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · clinical accountability -->
+<section class="scene" id="outcomes">
+  <div class="wrap">
+    <div class="eyebrow">Clinic outcomes</div>
+    <h2>From individual outcomes<br>to clinical accountability.</h2>
+    <p class="sub">Clinics are increasingly asked to show measurable results, not promises.</p>
+    <p class="sub">Trajectories structures client follow-up around a documented baseline, an individual target, a forecast recorded in advance and systematic outcome verification — the foundations of meaningful clinical outcome reporting.</p>
+    <div class="chain"><span>Baseline</span><i>·</i><span>Individual target</span><i>·</i><span class="em">Forecast</span><i>·</i><span class="em">Verification</span></div>
+  </div>
+</section>
+
+
+<!-- close -->
+<section class="scene alt" id="close">
+  <div class="wrap">
+    <p class="def">It fits your practice. You stay in control.</p>
+    <div class="actions">
+      <a class="btn" href="what-you-gain.html#doors">Get started</a>
+      <a class="link" href="for-your-clients.html">Next: For your clients →</a>
+    </div>
+    <div class="proof"><span>Physician-built</span><span>Forecast recorded in advance</span><span>Client-ready documents, under your name</span></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="slogan">Trajectories™ — Forecast. Act. Verify.</span>
+    <nav class="fnav" aria-label="Site"><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="for-your-practice.html" aria-current="page">For your practice</a><a href="for-your-clients.html">For your clients</a><a href="case-examples.html">Case examples</a><a href="what-you-gain.html">What you gain</a></nav>
+    <span class="tiny">For independent physicians, clinics and medical groups. Clinical decisions remain with the licensed treating physician.</span>
+    <span class="tiny fcontact"><a href="https://wa.me/971504958978" target="_blank" rel="noopener">WhatsApp +971 50 495 8978</a> · <a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a> · <a href="https://shagov.pro/meet" target="_blank" rel="noopener">Founder: Yevgen Shagov →</a></span>
+    <span class="tiny">Trajectories L.L.C-FZ · Dubai, United Arab Emirates</span>
+  </div>
+</footer>
+
+<dialog id="d-menu"><div class="dlg">
+  <div class="hd"><span class="nm">Trajectories</span><button class="x" data-close aria-label="Close">×</button></div>
+  <nav class="mlist" aria-label="Pages"><a href="index.html">Home<small>01</small></a><a href="how-it-works.html">How it works<small>02</small></a><a href="for-your-practice.html" aria-current="page">For your practice<small>03</small></a><a href="for-your-clients.html">For your clients<small>04</small></a><a href="case-examples.html">Case examples<small>05</small></a><a href="what-you-gain.html">What you gain<small>06</small></a></nav>
+  <div class="mgo"><a class="btn" href="what-you-gain.html#doors">Get started</a><span class="tiny" style="text-align:left">Experience it. Verify it. Decide what comes next.</span><span class="tiny fcontact" style="text-align:left"><a href="https://wa.me/971504958978" target="_blank" rel="noopener">WhatsApp +971 50 495 8978</a> · <a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a> · <a href="https://shagov.pro/meet" target="_blank" rel="noopener">Founder: Yevgen Shagov →</a></span></div>
+</div></dialog>
+
+<script>
+  document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => { const d = document.getElementById(b.dataset.open); if (d && !d.open) d.showModal(); }));
+  document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
+  document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
+  document.querySelectorAll('#d-menu a').forEach(a => a.addEventListener('click', () => document.getElementById('d-menu').close()));
+</script>
+</body>
+</html>
